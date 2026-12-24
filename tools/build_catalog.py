@@ -1,11 +1,16 @@
 # -*- coding: utf-8 -*-
-"""扫描「历史学」「文学」两个源稿目录，合并去重，生成 tools/catalog.json 与 README 规模总表。"""
+"""扫描「历史学」「文学」「考古学与文化遗产」三个源稿目录，合并去重，生成 tools/catalog.json，
+并在 README 末尾追加/维护「考古学与文化遗产卷」规模总表小节（旧表一律不动）。
+
+纪律：旧「## 规模总表」（历史学＋文学 77 册）只追加不重写；新卷另立表格，状态列由 mkbook.py 回写。
+"""
 import os, json, re, io
 from pypinyin import lazy_pinyin
 
 ROOT = r"C:\cj\histlit"
 BASE = r"E:\吴翔\书籍\哲学书\名著简牍"
-SUBJECTS = ["历史学", "文学"]
+SUBJECTS = ["历史学", "文学", "考古学与文化遗产"]
+ORDER = {"历史学": 0, "文学": 1, "考古学与文化遗产": 2}
 TAG = re.compile(r"[\s]*(SY|LY|FY|WY|TS|JG|Y|J|@)$")
 
 items = []
@@ -37,7 +42,7 @@ for it in items:
     old = uniq.get(key)
     if old is None or (old["src"].lower().endswith(".docx") and it["src"].lower().endswith(".md")):
         uniq[key] = it
-items = sorted(uniq.values(), key=lambda it: (it["subject"] != "历史学", it["label"]))
+items = sorted(uniq.values(), key=lambda it: (ORDER.get(it["subject"], 9), it["label"]))
 
 catalog = []
 for i, it in enumerate(items, 1):
@@ -54,22 +59,32 @@ for i, it in enumerate(items, 1):
 io.open(os.path.join(ROOT, "tools", "catalog.json"), "w", encoding="utf-8", newline="\n").write(
     json.dumps(catalog, ensure_ascii=False, indent=1))
 
-n_hist = sum(1 for c in catalog if c["subject"] == "历史学")
-rows = ["", "## 规模总表", "",
-        "源稿为「名著简牍·历史学」与「名著简牍·文学」两目录（同名 .md/.docx 取 .md），合并去重后共 **%d 册**：历史学 %d 册、文学 %d 册。按一册一书蒸馏，卡片格式沿用 RIA++。" % (len(catalog), n_hist, len(catalog) - n_hist), "",
-        "| # | 学科 | 书目 | 状态 | 目录 |", "|---|---|---|---|---|"]
+by = {}
 for c in catalog:
-    rows.append("| %s | %s | %s | 待蒸馏 | `books/%s/` |" % (c["idx"][1:], c["subject"], c["label"], c["dir"]))
-rows.append("")
+    by.setdefault(c["subject"], []).append(c)
+
+
+def table(subject, heading, note):
+    rows = ["## " + heading, "", note, "",
+            "| # | 学科 | 书目 | 状态 | 目录 |", "|---|---|---|---|---|"]
+    for c in by.get(subject, []):
+        rows.append("| %s | %s | %s | 待蒸馏 | `books/%s/` |" % (c["idx"][1:], c["subject"], c["label"], c["dir"]))
+    rows.append("")
+    return rows
+
+
+n_new = len(by.get("考古学与文化遗产", []))
+sec = table("考古学与文化遗产", "考古学与文化遗产卷规模总表（%d 册）" % n_new,
+            "本卷为并入本库的第三个学科卷（2026-12-24 起），源稿为「名著简牍·考古学与文化遗产」目录（同名 .md/.docx 取 .md），去重后共 **%d 册**；上表「历史学＋文学」77 册不因本卷改动。" % n_new)
+
 rp = os.path.join(ROOT, "README.md")
 txt = io.open(rp, encoding="utf-8").read() if os.path.exists(rp) else ""
-if "## 规模总表" not in txt:
-    txt = txt.rstrip("\n") + "\n" + "\n".join(rows) + "\n"
+key = "## 考古学与文化遗产卷规模总表"
+if key not in txt:
+    txt = txt.rstrip("\n") + "\n\n" + "\n".join(sec) + "\n"
+    io.open(rp, "w", encoding="utf-8", newline="\n").write(txt)
+    print("README 追加新卷小节")
 else:
-    head = txt.split("## 规模总表")[0].rstrip("\n")
-    tail = ""
-    if "\n## 维护" in txt:
-        tail = "\n## 维护" + txt.split("\n## 维护", 1)[1]
-    txt = head + "\n" + "\n".join(rows) + tail
-io.open(rp, "w", encoding="utf-8", newline="\n").write(txt)
-print("catalog", len(catalog))
+    print("README 已有新卷小节，跳过（避免重置状态列）")
+
+print("catalog", len(catalog), {k: len(v) for k, v in by.items()})

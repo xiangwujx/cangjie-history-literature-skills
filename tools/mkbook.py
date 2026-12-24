@@ -11,12 +11,12 @@ DATE = "2026-12-24"
 
 BOOK_README = """# {label} · 仓颉 Skill 项目
 
-- 源稿：`{src}`（名著简牍 · 历史学与文学卷）
+- 源稿：`{src}`（名著简牍 · {volume}）
 - 编号：`{idx}`
 - 作者：{author}
 - 卡片：{n} 个，见 [Skill 索引](SKILL-INDEX.md)
 - 格式：RIA++（R 原著锚点转述／I 方法论骨架／A1 原著应用／A2 触发场景／E 执行／B 边界）
-- 边界提示：本册卡片把原著论证与其当代迁移分开；涉及史料考证、文本校勘与阐释判断的步骤只是分析框架，不替代原始文献校勘、版本核对与专业判断。
+- 边界提示：本册卡片把原著论证与其当代迁移分开；{boundary}
 - 蒸馏日期：{date}
 """
 
@@ -82,6 +82,13 @@ related_skills: [{related}]
 
 def main(idx):
     data = json.load(io.open(os.path.join(ROOT, "tools", "data", idx + ".json"), encoding="utf-8"))
+    cat = {c["idx"]: c for c in json.load(io.open(os.path.join(ROOT, "tools", "catalog.json"), encoding="utf-8"))}
+    subject = data.get("subject") or cat.get(idx, {}).get("subject", "历史学")
+    volume = {"历史学": "历史学与文学卷", "文学": "历史学与文学卷",
+              "考古学与文化遗产": "考古学与文化遗产卷（并入历史学与文学库）"}.get(subject, "历史学与文学卷")
+    boundary = {
+        "考古学与文化遗产": "涉及地层判断、器物断代、遗址性质、保护修复方案与遗产价值评估的步骤只是分析框架，不替代田野实操、实验室检测、鉴定与法定保护程序。",
+    }.get(subject, "涉及史料考证、文本校勘与阐释判断的步骤只是分析框架，不替代原始文献校勘、版本核对与专业判断。")
     d = os.path.join(ROOT, "books", data["dir"])
     os.makedirs(os.path.join(d, "skills"), exist_ok=True)
     names = [c["name"] for c in data["cards"]]
@@ -106,7 +113,7 @@ def main(idx):
 
     io.open(os.path.join(d, "README.md"), "w", encoding="utf-8", newline="\n").write(
         BOOK_README.format(label=data["label"], src=data["src"], idx=idx, author=data["author"],
-                           n=len(rows), date=DATE))
+                           n=len(rows), date=DATE, volume=volume, boundary=boundary))
     lines = ["# %s · Skill 索引" % data["label"], "",
              "- 源稿：`%s`" % data["src"], "- 卡片数：%d" % len(rows), "",
              "| # | Skill | 名称 | 何时用 |", "|---|---|---|---|"]

@@ -691,5 +691,140 @@
   "title": "呐喊",
   "subject": "文学",
   "src": "鲁迅《呐喊》.md"
+ },
+ {
+  "idx": "p078",
+  "dir": "p078-yue-du-guo-qu--dang-dai-kao-gu-xue-de-quan-shi-fang-fa",
+  "label": "伊恩·霍德《阅读过去：当代考古学的诠释方法》",
+  "author": "伊恩·霍德",
+  "title": "阅读过去：当代考古学的诠释方法",
+  "subject": "考古学与文化遗产",
+  "src": "伊恩·霍德《阅读过去：当代考古学的诠释方法》LY.md"
+ },
+ {
+  "idx": "p079",
+  "dir": "p079-jian-qiao-cha-tu-kao-gu-shi",
+  "label": "保罗·巴恩（编）《剑桥插图考古史》",
+  "author": "保罗·巴恩（编）",
+  "title": "剑桥插图考古史",
+  "subject": "考古学与文化遗产",
+  "src": "保罗·巴恩（编）《剑桥插图考古史》SY.md"
+ },
+ {
+  "idx": "p080",
+  "dir": "p080-zhong-guo-kao-gu-xue--jiu-shi-qi-shi-dai-wan-qi-zhi-qing-to",
+  "label": "刘莉、陈星灿《中国考古学：旧石器时代晚期至青铜时代早期》",
+  "author": "刘莉、陈星灿",
+  "title": "中国考古学：旧石器时代晚期至青铜时代早期",
+  "subject": "考古学与文化遗产",
+  "src": "刘莉、陈星灿《中国考古学：旧石器时代晚期至青铜时代早期》LY.md"
+ },
+ {
+  "idx": "p081",
+  "dir": "p081-kao-gu-xue-lun-wen-ji",
+  "label": "夏鼐《考古学论文集》",
+  "author": "夏鼐",
+  "title": "考古学论文集",
+  "subject": "考古学与文化遗产",
+  "src": "夏鼐《考古学论文集》.md"
+ },
+ {
+  "idx": "p082",
+  "dir": "p082-kao-gu-xue-si-xiang-shi",
+  "label": "布鲁斯·特里格《考古学思想史》",
+  "author": "布鲁斯·特里格",
+  "title": "考古学思想史",
+  "subject": "考古学与文化遗产",
+  "src": "布鲁斯·特里格《考古学思想史》SY.md"
+ },
+ {
+  "idx": "p083",
+  "dir": "p083-tian-ye-kao-gu-xue-dao-lun",
+  "label": "彼得·德鲁特《田野考古学导论》",
+  "author": "彼得·德鲁特",
+  "title": "田野考古学导论",
+  "subject": "考古学与文化遗产",
+  "src": "彼得·德鲁特《田野考古学导论》FY.md"
+ },
+ {
+  "idx": "p084",
+  "dir": "p084-kao-gu-xue-jia-de-shi-yan-shi--kao-gu-zheng-ju-fen-xi",
+  "label": "爱德华·班宁《考古学家的实验室：考古证据分析》",
+  "author": "爱德华·班宁",
+  "title": "考古学家的实验室：考古证据分析",
+  "subject": "考古学与文化遗产",
+  "src": "爱德华·班宁《考古学家的实验室：考古证据分析》FY.md"
+ },
+ {
+  "idx": "p085",
+  "dir": "p085-kao-gu-xue--li-lun--fang-fa-yu-shi-jian",
+  "label": "科林·伦福儒、保罗·巴恩《考古学：理论、方法与实践》",
+  "author": "科林·伦福儒、保罗·巴恩",
+  "title": "考古学：理论、方法与实践",
+  "subject": "考古学与文化遗产",
+  "src": "科林·伦福儒、保罗·巴恩《考古学：理论、方法与实践》FY.md"
+ },
+ {
+  "idx": "p086",
+  "dir": "p086-kao-gu-xue-yu-yi-chan",
+  "label": "约翰·卡曼《考古学与遗产》",
+  "author": "约翰·卡曼",
+  "title": "考古学与遗产",
+  "subject": "考古学与文化遗产",
+  "src": "约翰·卡曼《考古学与遗产》LY.md"
+ },
+ {
+  "idx": "p087",
+  "dir": "p087-yi-chan-de-wei-lai--zi-ran-yu-wen-hua-yi-chan-shi-jian-de-b",
+  "label": "罗德尼·哈里森等《遗产的未来：自然与文化遗产实践的比较路径》",
+  "author": "罗德尼·哈里森等",
+  "title": "遗产的未来：自然与文化遗产实践的比较路径",
+  "subject": "考古学与文化遗产",
+  "src": "罗德尼·哈里森等《遗产的未来：自然与文化遗产实践的比较路径》LY.md"
+ },
+ {
+  "idx": "p088",
+  "dir": "p088-bo-wu-guan-yan-jiu-shou-ce",
+  "label": "莎伦·麦克唐纳（编）《博物馆研究手册》",
+  "author": "莎伦·麦克唐纳（编）",
+  "title": "博物馆研究手册",
+  "subject": "考古学与文化遗产",
+  "src": "莎伦·麦克唐纳（编）《博物馆研究手册》SY.md"
+ },
+ {
+  "idx": "p089",
+  "dir": "p089-kao-gu-fa-jue-ji-shu",
+  "label": "菲利普·巴克《考古发掘技术》",
+  "author": "菲利普·巴克",
+  "title": "考古发掘技术",
+  "subject": "考古学与文化遗产",
+  "src": "菲利普·巴克《考古发掘技术》FY.md"
+ },
+ {
+  "idx": "p090",
+  "dir": "p090-bei-yi-wang-de-xiao-shi--mei-guo-li-shi-kao-gu-xue",
+  "label": "詹姆斯·迪茨《被遗忘的小事：美国历史考古学》",
+  "author": "詹姆斯·迪茨",
+  "title": "被遗忘的小事：美国历史考古学",
+  "subject": "考古学与文化遗产",
+  "src": "詹姆斯·迪茨《被遗忘的小事：美国历史考古学》LY.md"
+ },
+ {
+  "idx": "p091",
+  "dir": "p091-zhong-gou-kao-gu-xue--li-lun-yu-shi-jian",
+  "label": "迈克尔·尚克斯、克里斯托弗·蒂利《重构考古学：理论与实践》",
+  "author": "迈克尔·尚克斯、克里斯托弗·蒂利",
+  "title": "重构考古学：理论与实践",
+  "subject": "考古学与文化遗产",
+  "src": "迈克尔·尚克斯、克里斯托弗·蒂利《重构考古学：理论与实践》LY.md"
+ },
+ {
+  "idx": "p092",
+  "dir": "p092-kao-gu-xue-li-lun-dao-lun",
+  "label": "马修·约翰逊《考古学理论导论》",
+  "author": "马修·约翰逊",
+  "title": "考古学理论导论",
+  "subject": "考古学与文化遗产",
+  "src": "马修·约翰逊《考古学理论导论》FY.md"
  }
 ]

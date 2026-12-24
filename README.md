@@ -105,3 +105,26 @@ git add -A && git commit -m "…" && git push
 | 077 | 文学 | 鲁迅《呐喊》 | 已蒸馏 7 张 | `books/p077-na-han/` |
 
 **合计**：77 册已全部蒸馏，共 **544 张 SKILL.md**（历史学 41 册 292 张；文学 36 册 252 张）。
+
+## 考古学与文化遗产卷规模总表（15 册）
+
+本卷为并入本库的第三个学科卷（2026-12-24 起），源稿为「名著简牍·考古学与文化遗产」目录（同名 .md/.docx 取 .md），去重后共 **15 册**；上表「历史学＋文学」77 册不因本卷改动。
+
+| # | 学科 | 书目 | 状态 | 目录 |
+|---|---|---|---|---|
+| 078 | 考古学与文化遗产 | 伊恩·霍德《阅读过去：当代考古学的诠释方法》 | 已蒸馏 7 张 | `books/p078-yue-du-guo-qu--dang-dai-kao-gu-xue-de-quan-shi-fang-fa/` |
+| 079 | 考古学与文化遗产 | 保罗·巴恩（编）《剑桥插图考古史》 | 已蒸馏 7 张 | `books/p079-jian-qiao-cha-tu-kao-gu-shi/` |
+| 080 | 考古学与文化遗产 | 刘莉、陈星灿《中国考古学：旧石器时代晚期至青铜时代早期》 | 已蒸馏 7 张 | `books/p080-zhong-guo-kao-gu-xue--jiu-shi-qi-shi-dai-wan-qi-zhi-qing-to/` |
+| 081 | 考古学与文化遗产 | 夏鼐《考古学论文集》 | 待蒸馏 | `books/p081-kao-gu-xue-lun-wen-ji/` |
+| 082 | 考古学与文化遗产 | 布鲁斯·特里格《考古学思想史》 | 待蒸馏 | `books/p082-kao-gu-xue-si-xiang-shi/` |
+| 083 | 考古学与文化遗产 | 彼得·德鲁特《田野考古学导论》 | 待蒸馏 | `books/p083-tian-ye-kao-gu-xue-dao-lun/` |
+| 084 | 考古学与文化遗产 | 爱德华·班宁《考古学家的实验室：考古证据分析》 | 待蒸馏 | `books/p084-kao-gu-xue-jia-de-shi-yan-shi--kao-gu-zheng-ju-fen-xi/` |
+| 085 | 考古学与文化遗产 | 科林·伦福儒、保罗·巴恩《考古学：理论、方法与实践》 | 待蒸馏 | `books/p085-kao-gu-xue--li-lun--fang-fa-yu-shi-jian/` |
+| 086 | 考古学与文化遗产 | 约翰·卡曼《考古学与遗产》 | 待蒸馏 | `books/p086-kao-gu-xue-yu-yi-chan/` |
+| 087 | 考古学与文化遗产 | 罗德尼·哈里森等《遗产的未来：自然与文化遗产实践的比较路径》 | 待蒸馏 | `books/p087-yi-chan-de-wei-lai--zi-ran-yu-wen-hua-yi-chan-shi-jian-de-b/` |
+| 088 | 考古学与文化遗产 | 莎伦·麦克唐纳（编）《博物馆研究手册》 | 待蒸馏 | `books/p088-bo-wu-guan-yan-jiu-shou-ce/` |
+| 089 | 考古学与文化遗产 | 菲利普·巴克《考古发掘技术》 | 待蒸馏 | `books/p089-kao-gu-fa-jue-ji-shu/` |
+| 090 | 考古学与文化遗产 | 詹姆斯·迪茨《被遗忘的小事：美国历史考古学》 | 待蒸馏 | `books/p090-bei-yi-wang-de-xiao-shi--mei-guo-li-shi-kao-gu-xue/` |
+| 091 | 考古学与文化遗产 | 迈克尔·尚克斯、克里斯托弗·蒂利《重构考古学：理论与实践》 | 待蒸馏 | `books/p091-zhong-gou-kao-gu-xue--li-lun-yu-shi-jian/` |
+| 092 | 考古学与文化遗产 | 马修·约翰逊《考古学理论导论》 | 待蒸馏 | `books/p092-kao-gu-xue-li-lun-dao-lun/` |
+
