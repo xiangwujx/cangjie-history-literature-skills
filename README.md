@@ -121,9 +121,9 @@ git add -A && git commit -m "…" && git push
 | 084 | 考古学与文化遗产 | 爱德华·班宁《考古学家的实验室：考古证据分析》 | 已蒸馏 7 张 | `books/p084-kao-gu-xue-jia-de-shi-yan-shi--kao-gu-zheng-ju-fen-xi/` |
 | 085 | 考古学与文化遗产 | 科林·伦福儒、保罗·巴恩《考古学：理论、方法与实践》 | 已蒸馏 7 张 | `books/p085-kao-gu-xue--li-lun--fang-fa-yu-shi-jian/` |
 | 086 | 考古学与文化遗产 | 约翰·卡曼《考古学与遗产》 | 已蒸馏 7 张 | `books/p086-kao-gu-xue-yu-yi-chan/` |
-| 087 | 考古学与文化遗产 | 罗德尼·哈里森等《遗产的未来：自然与文化遗产实践的比较路径》 | 待蒸馏 | `books/p087-yi-chan-de-wei-lai--zi-ran-yu-wen-hua-yi-chan-shi-jian-de-b/` |
-| 088 | 考古学与文化遗产 | 莎伦·麦克唐纳（编）《博物馆研究手册》 | 待蒸馏 | `books/p088-bo-wu-guan-yan-jiu-shou-ce/` |
-| 089 | 考古学与文化遗产 | 菲利普·巴克《考古发掘技术》 | 待蒸馏 | `books/p089-kao-gu-fa-jue-ji-shu/` |
+| 087 | 考古学与文化遗产 | 罗德尼·哈里森等《遗产的未来：自然与文化遗产实践的比较路径》 | 已蒸馏 6 张 | `books/p087-yi-chan-de-wei-lai--zi-ran-yu-wen-hua-yi-chan-shi-jian-de-b/` |
+| 088 | 考古学与文化遗产 | 莎伦·麦克唐纳（编）《博物馆研究手册》 | 已蒸馏 7 张 | `books/p088-bo-wu-guan-yan-jiu-shou-ce/` |
+| 089 | 考古学与文化遗产 | 菲利普·巴克《考古发掘技术》 | 已蒸馏 7 张 | `books/p089-kao-gu-fa-jue-ji-shu/` |
 | 090 | 考古学与文化遗产 | 詹姆斯·迪茨《被遗忘的小事：美国历史考古学》 | 待蒸馏 | `books/p090-bei-yi-wang-de-xiao-shi--mei-guo-li-shi-kao-gu-xue/` |
 | 091 | 考古学与文化遗产 | 迈克尔·尚克斯、克里斯托弗·蒂利《重构考古学：理论与实践》 | 待蒸馏 | `books/p091-zhong-gou-kao-gu-xue--li-lun-yu-shi-jian/` |
 | 092 | 考古学与文化遗产 | 马修·约翰逊《考古学理论导论》 | 待蒸馏 | `books/p092-kao-gu-xue-li-lun-dao-lun/` |
