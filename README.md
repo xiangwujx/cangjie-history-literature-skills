@@ -89,9 +89,9 @@ git add -A && git commit -m "…" && git push
 | 061 | 文学 | 罗贯中《三国演义》 | 已蒸馏 7 张 | `books/p061-san-guo-yan-yi/` |
 | 062 | 文学 | 荷马《伊利亚特》 | 已蒸馏 7 张 | `books/p062-yi-li-ya-te/` |
 | 063 | 文学 | 荷马《奥德赛》 | 已蒸馏 7 张 | `books/p063-ao-de-sai/` |
-| 064 | 文学 | 莫言《蛙》 | 待蒸馏 | `books/p064-wa/` |
-| 065 | 文学 | 詹姆斯·乔伊斯《尤利西斯》 | 待蒸馏 | `books/p065-you-li-xi-si/` |
-| 066 | 文学 | 让-雅克·卢梭《忏悔录》 | 待蒸馏 | `books/p066-chan-hui-lu/` |
+| 064 | 文学 | 莫言《蛙》 | 已蒸馏 7 张 | `books/p064-wa/` |
+| 065 | 文学 | 詹姆斯·乔伊斯《尤利西斯》 | 已蒸馏 7 张 | `books/p065-you-li-xi-si/` |
+| 066 | 文学 | 让-雅克·卢梭《忏悔录》 | 已蒸馏 7 张 | `books/p066-chan-hui-lu/` |
 | 067 | 文学 | 诺斯罗普·弗莱《批评的解剖》 | 待蒸馏 | `books/p067-pi-ping-de-jie-pou/` |
 | 068 | 文学 | 豪尔赫·路易斯·博尔赫斯《小径分岔的花园》 | 待蒸馏 | `books/p068-xiao-jing-fen-cha-de-hua-yuan/` |
 | 069 | 文学 | 费奥多尔·陀思妥耶夫斯基《卡拉马佐夫兄弟》 | 待蒸馏 | `books/p069-ka-la-ma-zuo-fu-xiong-di/` |
