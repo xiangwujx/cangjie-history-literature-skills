@@ -98,8 +98,8 @@ git add -A && git commit -m "…" && git push
 | 070 | 文学 | 费奥多尔·陀思妥耶夫斯基《罪与罚》 | 已蒸馏 7 张 | `books/p070-zui-yu-fa/` |
 | 071 | 文学 | 赫尔曼·黑塞《德米安：彷徨少年时》 | 已蒸馏 7 张 | `books/p071-de-mi-an--pang-huang-shao-nian-shi/` |
 | 072 | 文学 | 赫西俄德《工作与时日》 | 已蒸馏 7 张 | `books/p072-gong-zuo-yu-shi-ri/` |
-| 073 | 文学 | 赫西俄德《神谱》 | 待蒸馏 | `books/p073-shen-pu/` |
-| 074 | 文学 | 阿尔贝·加缪《局外人》 | 待蒸馏 | `books/p074-ju-wai-ren/` |
+| 073 | 文学 | 赫西俄德《神谱》 | 已蒸馏 7 张 | `books/p073-shen-pu/` |
+| 074 | 文学 | 阿尔贝·加缪《局外人》 | 已蒸馏 7 张 | `books/p074-ju-wai-ren/` |
 | 075 | 文学 | 韦勒克、沃伦《文学理论》 | 待蒸馏 | `books/p075-wen-xue-li-lun/` |
 | 076 | 文学 | 马塞尔·普鲁斯特《追忆似水年华》 | 待蒸馏 | `books/p076-zhui-yi-shi-shui-nian-hua/` |
 | 077 | 文学 | 鲁迅《呐喊》 | 待蒸馏 | `books/p077-na-han/` |
