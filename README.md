@@ -62,8 +62,8 @@ git add -A && git commit -m "…" && git push
 | 034 | 历史学 | 贾雷德·戴蒙德《枪炮、病菌与钢铁》 | 待蒸馏 | `books/p034-qiang-pao--bing-jun-yu-gang-tie/` |
 | 035 | 历史学 | 赫伯特·巴特菲尔德《历史的辉格解释》 | 已蒸馏 7 张 | `books/p035-li-shi-de-hui-ge-jie-shi/` |
 | 036 | 历史学 | 赫尔曼·保罗《过去是什么：历史理论的关键问题》 | 待蒸馏 | `books/p036-guo-qu-shi-shen-me--li-shi-li-lun-de-guan-jian-wen-ti/` |
-| 037 | 历史学 | 钱穆《国史大纲》 | 待蒸馏 | `books/p037-guo-shi-da-gang/` |
-| 038 | 历史学 | 阿诺德·汤因比《历史研究》 | 待蒸馏 | `books/p038-li-shi-yan-jiu/` |
+| 037 | 历史学 | 钱穆《国史大纲》 | 已蒸馏 7 张 | `books/p037-guo-shi-da-gang/` |
+| 038 | 历史学 | 阿诺德·汤因比《历史研究》 | 已蒸馏 7 张 | `books/p038-li-shi-yan-jiu/` |
 | 039 | 历史学 | 陈寅恪《隋唐制度渊源略论稿》 | 待蒸馏 | `books/p039-sui-tang-zhi-du-yuan-yuan-lve-lun-gao/` |
 | 040 | 历史学 | 马克·布洛赫《历史学家的技艺》 | 待蒸馏 | `books/p040-li-shi-xue-jia-de-ji-yi/` |
 | 041 | 历史学 | 黄仁宇《中国大历史》 | 待蒸馏 | `books/p041-zhong-guo-da-li-shi/` |
