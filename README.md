@@ -86,9 +86,9 @@ git add -A && git commit -m "…" && git push
 | 058 | 文学 | 约翰·沃尔夫冈·冯·歌德《浮士德》 | 已蒸馏 7 张 | `books/p058-fu-shi-de/` |
 | 059 | 文学 | 维克多·雨果《悲惨世界》 | 已蒸馏 7 张 | `books/p059-bei-can-shi-jie/` |
 | 060 | 文学 | 罗曼·英加登《文学的艺术作品》 | 已蒸馏 7 张 | `books/p060-wen-xue-de-yi-shu-zuo-pin/` |
-| 061 | 文学 | 罗贯中《三国演义》 | 待蒸馏 | `books/p061-san-guo-yan-yi/` |
-| 062 | 文学 | 荷马《伊利亚特》 | 待蒸馏 | `books/p062-yi-li-ya-te/` |
-| 063 | 文学 | 荷马《奥德赛》 | 待蒸馏 | `books/p063-ao-de-sai/` |
+| 061 | 文学 | 罗贯中《三国演义》 | 已蒸馏 7 张 | `books/p061-san-guo-yan-yi/` |
+| 062 | 文学 | 荷马《伊利亚特》 | 已蒸馏 7 张 | `books/p062-yi-li-ya-te/` |
+| 063 | 文学 | 荷马《奥德赛》 | 已蒸馏 7 张 | `books/p063-ao-de-sai/` |
 | 064 | 文学 | 莫言《蛙》 | 待蒸馏 | `books/p064-wa/` |
 | 065 | 文学 | 詹姆斯·乔伊斯《尤利西斯》 | 待蒸馏 | `books/p065-you-li-xi-si/` |
 | 066 | 文学 | 让-雅克·卢梭《忏悔录》 | 待蒸馏 | `books/p066-chan-hui-lu/` |
