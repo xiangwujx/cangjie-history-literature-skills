@@ -29,9 +29,9 @@ git add -A && git commit -m "…" && git push
 | 001 | 历史学 | 伊曼努尔·沃勒斯坦《现代世界体系》 | 已蒸馏 7 张 | `books/p001-xian-dai-shi-jie-ti-xi/` |
 | 002 | 历史学 | 余英时《历史与思想》 | 已蒸馏 7 张 | `books/p002-li-shi-yu-si-xiang/` |
 | 003 | 历史学 | 余英时《士与中国文化》 | 已蒸馏 7 张 | `books/p003-shi-yu-zhong-guo-wen-hua/` |
-| 004 | 历史学 | 入江昭《全球史与跨国史》 | 待蒸馏 | `books/p004-quan-qiu-shi-yu-kua-guo-shi/` |
-| 005 | 历史学 | 加藤祐三等《亚洲与欧美世界》 | 待蒸馏 | `books/p005-ya-zhou-yu-ou-mei-shi-jie/` |
-| 006 | 历史学 | 卜正民《哈佛中国史》 | 待蒸馏 | `books/p006-ha-fo-zhong-guo-shi/` |
+| 004 | 历史学 | 入江昭《全球史与跨国史》 | 已蒸馏 7 张 | `books/p004-quan-qiu-shi-yu-kua-guo-shi/` |
+| 005 | 历史学 | 加藤祐三等《亚洲与欧美世界》 | 已蒸馏 7 张 | `books/p005-ya-zhou-yu-ou-mei-shi-jie/` |
+| 006 | 历史学 | 卜正民《哈佛中国史》 | 已蒸馏 7 张 | `books/p006-ha-fo-zhong-guo-shi/` |
 | 007 | 历史学 | 司马光《资治通鉴》 | 待蒸馏 | `books/p007-zi-zhi-tong-jian/` |
 | 008 | 历史学 | 司马迁《史记》 | 待蒸馏 | `books/p008-shi-ji/` |
 | 009 | 历史学 | 吕思勉《中国通史》 | 待蒸馏 | `books/p009-zhong-guo-tong-shi/` |
