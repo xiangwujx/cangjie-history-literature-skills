@@ -92,9 +92,9 @@ git add -A && git commit -m "…" && git push
 | 064 | 文学 | 莫言《蛙》 | 已蒸馏 7 张 | `books/p064-wa/` |
 | 065 | 文学 | 詹姆斯·乔伊斯《尤利西斯》 | 已蒸馏 7 张 | `books/p065-you-li-xi-si/` |
 | 066 | 文学 | 让-雅克·卢梭《忏悔录》 | 已蒸馏 7 张 | `books/p066-chan-hui-lu/` |
-| 067 | 文学 | 诺斯罗普·弗莱《批评的解剖》 | 待蒸馏 | `books/p067-pi-ping-de-jie-pou/` |
-| 068 | 文学 | 豪尔赫·路易斯·博尔赫斯《小径分岔的花园》 | 待蒸馏 | `books/p068-xiao-jing-fen-cha-de-hua-yuan/` |
-| 069 | 文学 | 费奥多尔·陀思妥耶夫斯基《卡拉马佐夫兄弟》 | 待蒸馏 | `books/p069-ka-la-ma-zuo-fu-xiong-di/` |
+| 067 | 文学 | 诺斯罗普·弗莱《批评的解剖》 | 已蒸馏 7 张 | `books/p067-pi-ping-de-jie-pou/` |
+| 068 | 文学 | 豪尔赫·路易斯·博尔赫斯《小径分岔的花园》 | 已蒸馏 6 张 | `books/p068-xiao-jing-fen-cha-de-hua-yuan/` |
+| 069 | 文学 | 费奥多尔·陀思妥耶夫斯基《卡拉马佐夫兄弟》 | 已蒸馏 6 张 | `books/p069-ka-la-ma-zuo-fu-xiong-di/` |
 | 070 | 文学 | 费奥多尔·陀思妥耶夫斯基《罪与罚》 | 待蒸馏 | `books/p070-zui-yu-fa/` |
 | 071 | 文学 | 赫尔曼·黑塞《德米安：彷徨少年时》 | 待蒸馏 | `books/p071-de-mi-an--pang-huang-shao-nian-shi/` |
 | 072 | 文学 | 赫西俄德《工作与时日》 | 待蒸馏 | `books/p072-gong-zuo-yu-shi-ri/` |
