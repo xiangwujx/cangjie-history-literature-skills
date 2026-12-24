@@ -80,9 +80,9 @@ git add -A && git commit -m "…" && git push
 | 052 | 文学 | 施耐庵《水浒传》 | 已蒸馏 7 张 | `books/p052-shui-hu-zhuan/` |
 | 053 | 文学 | 曹雪芹《红楼梦》 | 已蒸馏 7 张 | `books/p053-hong-lou-meng/` |
 | 054 | 文学 | 沈从文《边城》 | 已蒸馏 7 张 | `books/p054-bian-cheng/` |
-| 055 | 文学 | 爱德华·摩根·福斯特《小说面面观》 | 待蒸馏 | `books/p055-xiao-shuo-mian-mian-guan/` |
-| 056 | 文学 | 米格尔·德·塞万提斯《堂吉诃德》 | 待蒸馏 | `books/p056-tang-ji-he-de/` |
-| 057 | 文学 | 紫式部《源氏物语》 | 待蒸馏 | `books/p057-yuan-shi-wu-yu/` |
+| 055 | 文学 | 爱德华·摩根·福斯特《小说面面观》 | 已蒸馏 7 张 | `books/p055-xiao-shuo-mian-mian-guan/` |
+| 056 | 文学 | 米格尔·德·塞万提斯《堂吉诃德》 | 已蒸馏 7 张 | `books/p056-tang-ji-he-de/` |
+| 057 | 文学 | 紫式部《源氏物语》 | 已蒸馏 7 张 | `books/p057-yuan-shi-wu-yu/` |
 | 058 | 文学 | 约翰·沃尔夫冈·冯·歌德《浮士德》 | 待蒸馏 | `books/p058-fu-shi-de/` |
 | 059 | 文学 | 维克多·雨果《悲惨世界》 | 待蒸馏 | `books/p059-bei-can-shi-jie/` |
 | 060 | 文学 | 罗曼·英加登《文学的艺术作品》 | 待蒸馏 | `books/p060-wen-xue-de-yi-shu-zuo-pin/` |
