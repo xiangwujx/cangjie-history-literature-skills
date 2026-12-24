@@ -1,0 +1,695 @@
+[
+ {
+  "idx": "p001",
+  "dir": "p001-xian-dai-shi-jie-ti-xi",
+  "label": "伊曼努尔·沃勒斯坦《现代世界体系》",
+  "author": "伊曼努尔·沃勒斯坦",
+  "title": "现代世界体系",
+  "subject": "历史学",
+  "src": "伊曼努尔·沃勒斯坦《现代世界体系》LY.md"
+ },
+ {
+  "idx": "p002",
+  "dir": "p002-li-shi-yu-si-xiang",
+  "label": "余英时《历史与思想》",
+  "author": "余英时",
+  "title": "历史与思想",
+  "subject": "历史学",
+  "src": "余英时《历史与思想》LY.md"
+ },
+ {
+  "idx": "p003",
+  "dir": "p003-shi-yu-zhong-guo-wen-hua",
+  "label": "余英时《士与中国文化》",
+  "author": "余英时",
+  "title": "士与中国文化",
+  "subject": "历史学",
+  "src": "余英时《士与中国文化》.md"
+ },
+ {
+  "idx": "p004",
+  "dir": "p004-quan-qiu-shi-yu-kua-guo-shi",
+  "label": "入江昭《全球史与跨国史》",
+  "author": "入江昭",
+  "title": "全球史与跨国史",
+  "subject": "历史学",
+  "src": "入江昭《全球史与跨国史》LY.md"
+ },
+ {
+  "idx": "p005",
+  "dir": "p005-ya-zhou-yu-ou-mei-shi-jie",
+  "label": "加藤祐三等《亚洲与欧美世界》",
+  "author": "加藤祐三等",
+  "title": "亚洲与欧美世界",
+  "subject": "历史学",
+  "src": "加藤祐三等《亚洲与欧美世界》.md"
+ },
+ {
+  "idx": "p006",
+  "dir": "p006-ha-fo-zhong-guo-shi",
+  "label": "卜正民《哈佛中国史》",
+  "author": "卜正民",
+  "title": "哈佛中国史",
+  "subject": "历史学",
+  "src": "卜正民《哈佛中国史》.md"
+ },
+ {
+  "idx": "p007",
+  "dir": "p007-zi-zhi-tong-jian",
+  "label": "司马光《资治通鉴》",
+  "author": "司马光",
+  "title": "资治通鉴",
+  "subject": "历史学",
+  "src": "司马光《资治通鉴》.md"
+ },
+ {
+  "idx": "p008",
+  "dir": "p008-shi-ji",
+  "label": "司马迁《史记》",
+  "author": "司马迁",
+  "title": "史记",
+  "subject": "历史学",
+  "src": "司马迁《史记》.md"
+ },
+ {
+  "idx": "p009",
+  "dir": "p009-zhong-guo-tong-shi",
+  "label": "吕思勉《中国通史》",
+  "author": "吕思勉",
+  "title": "中国通史",
+  "subject": "历史学",
+  "src": "吕思勉《中国通史》SY.md"
+ },
+ {
+  "idx": "p010",
+  "dir": "p010-nian-dai-si-bu-qu",
+  "label": "埃里克·霍布斯鲍姆《年代四部曲》",
+  "author": "埃里克·霍布斯鲍姆",
+  "title": "年代四部曲",
+  "subject": "历史学",
+  "src": "埃里克·霍布斯鲍姆《年代四部曲》.md"
+ },
+ {
+  "idx": "p011",
+  "dir": "p011-ji-duan-de-nian-dai",
+  "label": "埃里克·霍布斯鲍姆《极端的年代》",
+  "author": "埃里克·霍布斯鲍姆",
+  "title": "极端的年代",
+  "subject": "历史学",
+  "src": "埃里克·霍布斯鲍姆《极端的年代》.md"
+ },
+ {
+  "idx": "p012",
+  "dir": "p012-shen-me-shi-quan-qiu-shi-",
+  "label": "塞巴斯蒂安·康拉德《什么是全球史？》",
+  "author": "塞巴斯蒂安·康拉德",
+  "title": "什么是全球史？",
+  "subject": "历史学",
+  "src": "塞巴斯蒂安·康拉德《什么是全球史？》FY.md"
+ },
+ {
+  "idx": "p013",
+  "dir": "p013-xi-fang-de-xing-qi",
+  "label": "威廉·麦克尼尔《西方的兴起》",
+  "author": "威廉·麦克尼尔",
+  "title": "西方的兴起",
+  "subject": "历史学",
+  "src": "威廉·麦克尼尔《西方的兴起》SY.md"
+ },
+ {
+  "idx": "p014",
+  "dir": "p014-li-shi-xue-shi-er-jiang",
+  "label": "安托万·普罗斯特《历史学十二讲》",
+  "author": "安托万·普罗斯特",
+  "title": "历史学十二讲",
+  "subject": "历史学",
+  "src": "安托万·普罗斯特《历史学十二讲》LY.md"
+ },
+ {
+  "idx": "p015",
+  "dir": "p015-jian-qiao-zhong-guo-shi",
+  "label": "崔瑞德、费正清《剑桥中国史》",
+  "author": "崔瑞德、费正清",
+  "title": "剑桥中国史",
+  "subject": "历史学",
+  "src": "崔瑞德、费正清《剑桥中国史》.md"
+ },
+ {
+  "idx": "p016",
+  "dir": "p016-li-shi",
+  "label": "希罗多德《历史》",
+  "author": "希罗多德",
+  "title": "历史",
+  "subject": "历史学",
+  "src": "希罗多德《历史》.md"
+ },
+ {
+  "idx": "p017",
+  "dir": "p017-zhan-hou-ou-zhou-shi",
+  "label": "托尼·朱特《战后欧洲史》",
+  "author": "托尼·朱特",
+  "title": "战后欧洲史",
+  "subject": "历史学",
+  "src": "托尼·朱特《战后欧洲史》SY.md"
+ },
+ {
+  "idx": "p018",
+  "dir": "p018-quan-qiu-tong-shi",
+  "label": "斯塔夫里阿诺斯《全球通史》",
+  "author": "斯塔夫里阿诺斯",
+  "title": "全球通史",
+  "subject": "历史学",
+  "src": "斯塔夫里阿诺斯《全球通史》LY.md"
+ },
+ {
+  "idx": "p019",
+  "dir": "p019-ren-lei-qun-xing-shan-yao-shi",
+  "label": "斯蒂芬·茨威格《人类群星闪耀时》",
+  "author": "斯蒂芬·茨威格",
+  "title": "人类群星闪耀时",
+  "subject": "历史学",
+  "src": "斯蒂芬·茨威格《人类群星闪耀时》.md"
+ },
+ {
+  "idx": "p020",
+  "dir": "p020-wan-wu-jian-shi",
+  "label": "比尔·布莱森《万物简史》",
+  "author": "比尔·布莱森",
+  "title": "万物简史",
+  "subject": "历史学",
+  "src": "比尔·布莱森《万物简史》J.md"
+ },
+ {
+  "idx": "p021",
+  "dir": "p021-zhong-guo-qian-jin-dai-si-xiang-de-yan-bian",
+  "label": "沟口雄三《中国前近代思想的演变》",
+  "author": "沟口雄三",
+  "title": "中国前近代思想的演变",
+  "subject": "历史学",
+  "src": "沟口雄三《中国前近代思想的演变》LY.md"
+ },
+ {
+  "idx": "p022",
+  "dir": "p022-yuan-shi-xue--shi-jiu-shi-ji-ou-zhou-de-li-shi-xiang-xiang",
+  "label": "海登·怀特《元史学：十九世纪欧洲的历史想象》",
+  "author": "海登·怀特",
+  "title": "元史学：十九世纪欧洲的历史想象",
+  "subject": "历史学",
+  "src": "海登·怀特《元史学：十九世纪欧洲的历史想象》LY.md"
+ },
+ {
+  "idx": "p023",
+  "dir": "p023-luo-ma-di-guo-shuai-wang-shi",
+  "label": "爱德华·吉本《罗马帝国衰亡史》",
+  "author": "爱德华·吉本",
+  "title": "罗马帝国衰亡史",
+  "subject": "历史学",
+  "src": "爱德华·吉本《罗马帝国衰亡史》.md"
+ },
+ {
+  "idx": "p024",
+  "dir": "p024-li-shi-shi-shen-me-",
+  "label": "爱德华·霍列特·卡尔《历史是什么？》",
+  "author": "爱德华·霍列特·卡尔",
+  "title": "历史是什么？",
+  "subject": "历史学",
+  "src": "爱德华·霍列特·卡尔《历史是什么？》LY.md"
+ },
+ {
+  "idx": "p025",
+  "dir": "p025-zhong-guo-li-shi-tong-lun",
+  "label": "王家范《中国历史通论》",
+  "author": "王家范",
+  "title": "中国历史通论",
+  "subject": "历史学",
+  "src": "王家范《中国历史通论》LY.md"
+ },
+ {
+  "idx": "p026",
+  "dir": "p026-bai-nian-dian-pei-yu-qian-nian-wang-fu",
+  "label": "王家范《百年颠沛与千年往复》",
+  "author": "王家范",
+  "title": "百年颠沛与千年往复",
+  "subject": "历史学",
+  "src": "王家范《百年颠沛与千年往复》.md"
+ },
+ {
+  "idx": "p027",
+  "dir": "p027-dong-jin-men-fa-zheng-zhi",
+  "label": "田余庆《东晋门阀政治》",
+  "author": "田余庆",
+  "title": "东晋门阀政治",
+  "subject": "历史学",
+  "src": "田余庆《东晋门阀政治》LY.md"
+ },
+ {
+  "idx": "p028",
+  "dir": "p028-li-shi-de-shu-xie",
+  "label": "米歇尔·德·塞尔托《历史的书写》",
+  "author": "米歇尔·德·塞尔托",
+  "title": "历史的书写",
+  "subject": "历史学",
+  "src": "米歇尔·德·塞尔托《历史的书写》LY.md"
+ },
+ {
+  "idx": "p029",
+  "dir": "p029-dong-wu-yan-zhong-de-ren-lei-shi",
+  "label": "约克·阿克维德《动物眼中的人类史》",
+  "author": "约克·阿克维德",
+  "title": "动物眼中的人类史",
+  "subject": "历史学",
+  "src": "约克·阿克维德《动物眼中的人类史》.md"
+ },
+ {
+  "idx": "p030",
+  "dir": "p030-li-shi-de-guan-nian",
+  "label": "罗宾·乔治·柯林武德《历史的观念》",
+  "author": "罗宾·乔治·柯林武德",
+  "title": "历史的观念",
+  "subject": "历史学",
+  "src": "罗宾·乔治·柯林武德《历史的观念》.md"
+ },
+ {
+  "idx": "p031",
+  "dir": "p031-da-fen-liu",
+  "label": "肯尼斯·彭慕兰《大分流》",
+  "author": "肯尼斯·彭慕兰",
+  "title": "大分流",
+  "subject": "历史学",
+  "src": "肯尼斯·彭慕兰《大分流》SY.md"
+ },
+ {
+  "idx": "p032",
+  "dir": "p032-zhong-guo-si-xiang-shi",
+  "label": "葛兆光《中国思想史》",
+  "author": "葛兆光",
+  "title": "中国思想史",
+  "subject": "历史学",
+  "src": "葛兆光《中国思想史》SY.md"
+ },
+ {
+  "idx": "p033",
+  "dir": "p033-di-zhong-hai-shi",
+  "label": "费尔南·布罗代尔《地中海史》",
+  "author": "费尔南·布罗代尔",
+  "title": "地中海史",
+  "subject": "历史学",
+  "src": "费尔南·布罗代尔《地中海史》.md"
+ },
+ {
+  "idx": "p034",
+  "dir": "p034-qiang-pao--bing-jun-yu-gang-tie",
+  "label": "贾雷德·戴蒙德《枪炮、病菌与钢铁》",
+  "author": "贾雷德·戴蒙德",
+  "title": "枪炮、病菌与钢铁",
+  "subject": "历史学",
+  "src": "贾雷德·戴蒙德《枪炮、病菌与钢铁》LY.md"
+ },
+ {
+  "idx": "p035",
+  "dir": "p035-li-shi-de-hui-ge-jie-shi",
+  "label": "赫伯特·巴特菲尔德《历史的辉格解释》",
+  "author": "赫伯特·巴特菲尔德",
+  "title": "历史的辉格解释",
+  "subject": "历史学",
+  "src": "赫伯特·巴特菲尔德《历史的辉格解释》LY.md"
+ },
+ {
+  "idx": "p036",
+  "dir": "p036-guo-qu-shi-shen-me--li-shi-li-lun-de-guan-jian-wen-ti",
+  "label": "赫尔曼·保罗《过去是什么：历史理论的关键问题》",
+  "author": "赫尔曼·保罗",
+  "title": "过去是什么：历史理论的关键问题",
+  "subject": "历史学",
+  "src": "赫尔曼·保罗《过去是什么：历史理论的关键问题》LY.md"
+ },
+ {
+  "idx": "p037",
+  "dir": "p037-guo-shi-da-gang",
+  "label": "钱穆《国史大纲》",
+  "author": "钱穆",
+  "title": "国史大纲",
+  "subject": "历史学",
+  "src": "钱穆《国史大纲》LY.md"
+ },
+ {
+  "idx": "p038",
+  "dir": "p038-li-shi-yan-jiu",
+  "label": "阿诺德·汤因比《历史研究》",
+  "author": "阿诺德·汤因比",
+  "title": "历史研究",
+  "subject": "历史学",
+  "src": "阿诺德·汤因比《历史研究》@.md"
+ },
+ {
+  "idx": "p039",
+  "dir": "p039-sui-tang-zhi-du-yuan-yuan-lve-lun-gao",
+  "label": "陈寅恪《隋唐制度渊源略论稿》",
+  "author": "陈寅恪",
+  "title": "隋唐制度渊源略论稿",
+  "subject": "历史学",
+  "src": "陈寅恪《隋唐制度渊源略论稿》SY.md"
+ },
+ {
+  "idx": "p040",
+  "dir": "p040-li-shi-xue-jia-de-ji-yi",
+  "label": "马克·布洛赫《历史学家的技艺》",
+  "author": "马克·布洛赫",
+  "title": "历史学家的技艺",
+  "subject": "历史学",
+  "src": "马克·布洛赫《历史学家的技艺》.md"
+ },
+ {
+  "idx": "p041",
+  "dir": "p041-zhong-guo-da-li-shi",
+  "label": "黄仁宇《中国大历史》",
+  "author": "黄仁宇",
+  "title": "中国大历史",
+  "subject": "历史学",
+  "src": "黄仁宇《中国大历史》.md"
+ },
+ {
+  "idx": "p042",
+  "dir": "p042-shen-qu",
+  "label": "但丁·阿利吉耶里《神曲》",
+  "author": "但丁·阿利吉耶里",
+  "title": "神曲",
+  "subject": "文学",
+  "src": "但丁·阿利吉耶里《神曲》.md"
+ },
+ {
+  "idx": "p043",
+  "dir": "p043-zhan-zheng-yu-he-ping",
+  "label": "列夫·尼古拉耶维奇·托尔斯泰《战争与和平》",
+  "author": "列夫·尼古拉耶维奇·托尔斯泰",
+  "title": "战争与和平",
+  "subject": "文学",
+  "src": "列夫·尼古拉耶维奇·托尔斯泰《战争与和平》.md"
+ },
+ {
+  "idx": "p044",
+  "dir": "p044-san-ti-quan-ji",
+  "label": "刘慈欣《三体全集》",
+  "author": "刘慈欣",
+  "title": "三体全集",
+  "subject": "文学",
+  "src": "刘慈欣《三体全集》.md"
+ },
+ {
+  "idx": "p045",
+  "dir": "p045-bai-nian-gu-du",
+  "label": "加西亚·马尔克斯《百年孤独》",
+  "author": "加西亚·马尔克斯",
+  "title": "百年孤独",
+  "subject": "文学",
+  "src": "加西亚·马尔克斯《百年孤独》.md"
+ },
+ {
+  "idx": "p046",
+  "dir": "p046-ren-jian-xi-ju",
+  "label": "奥诺雷·德·巴尔扎克《人间喜剧》",
+  "author": "奥诺雷·德·巴尔扎克",
+  "title": "人间喜剧",
+  "subject": "文学",
+  "src": "奥诺雷·德·巴尔扎克《人间喜剧》.md"
+ },
+ {
+  "idx": "p047",
+  "dir": "p047-ha-mu-lei-te",
+  "label": "威廉·莎士比亚《哈姆雷特》",
+  "author": "威廉·莎士比亚",
+  "title": "哈姆雷特",
+  "subject": "文学",
+  "src": "威廉·莎士比亚《哈姆雷特》.md"
+ },
+ {
+  "idx": "p048",
+  "dir": "p048-li-er-wang",
+  "label": "威廉·莎士比亚《李尔王》",
+  "author": "威廉·莎士比亚",
+  "title": "李尔王",
+  "subject": "文学",
+  "src": "威廉·莎士比亚《李尔王》.md"
+ },
+ {
+  "idx": "p049",
+  "dir": "p049-xue-guo",
+  "label": "川端康成《雪国》",
+  "author": "川端康成",
+  "title": "雪国",
+  "subject": "文学",
+  "src": "川端康成《雪国》WY.md"
+ },
+ {
+  "idx": "p050",
+  "dir": "p050-bian-xing-ji",
+  "label": "弗朗茨·卡夫卡《变形记》",
+  "author": "弗朗茨·卡夫卡",
+  "title": "变形记",
+  "subject": "文学",
+  "src": "弗朗茨·卡夫卡《变形记》.md"
+ },
+ {
+  "idx": "p051",
+  "dir": "p051-xi-fang-wen-xue-jian-shi",
+  "label": "文聘元《西方文学简史》",
+  "author": "文聘元",
+  "title": "西方文学简史",
+  "subject": "文学",
+  "src": "文聘元《西方文学简史》J.md"
+ },
+ {
+  "idx": "p052",
+  "dir": "p052-shui-hu-zhuan",
+  "label": "施耐庵《水浒传》",
+  "author": "施耐庵",
+  "title": "水浒传",
+  "subject": "文学",
+  "src": "施耐庵《水浒传》.md"
+ },
+ {
+  "idx": "p053",
+  "dir": "p053-hong-lou-meng",
+  "label": "曹雪芹《红楼梦》",
+  "author": "曹雪芹",
+  "title": "红楼梦",
+  "subject": "文学",
+  "src": "曹雪芹《红楼梦》.md"
+ },
+ {
+  "idx": "p054",
+  "dir": "p054-bian-cheng",
+  "label": "沈从文《边城》",
+  "author": "沈从文",
+  "title": "边城",
+  "subject": "文学",
+  "src": "沈从文《边城》.md"
+ },
+ {
+  "idx": "p055",
+  "dir": "p055-xiao-shuo-mian-mian-guan",
+  "label": "爱德华·摩根·福斯特《小说面面观》",
+  "author": "爱德华·摩根·福斯特",
+  "title": "小说面面观",
+  "subject": "文学",
+  "src": "爱德华·摩根·福斯特《小说面面观》LY.md"
+ },
+ {
+  "idx": "p056",
+  "dir": "p056-tang-ji-he-de",
+  "label": "米格尔·德·塞万提斯《堂吉诃德》",
+  "author": "米格尔·德·塞万提斯",
+  "title": "堂吉诃德",
+  "subject": "文学",
+  "src": "米格尔·德·塞万提斯《堂吉诃德》.md"
+ },
+ {
+  "idx": "p057",
+  "dir": "p057-yuan-shi-wu-yu",
+  "label": "紫式部《源氏物语》",
+  "author": "紫式部",
+  "title": "源氏物语",
+  "subject": "文学",
+  "src": "紫式部《源氏物语》WY.md"
+ },
+ {
+  "idx": "p058",
+  "dir": "p058-fu-shi-de",
+  "label": "约翰·沃尔夫冈·冯·歌德《浮士德》",
+  "author": "约翰·沃尔夫冈·冯·歌德",
+  "title": "浮士德",
+  "subject": "文学",
+  "src": "约翰·沃尔夫冈·冯·歌德《浮士德》.md"
+ },
+ {
+  "idx": "p059",
+  "dir": "p059-bei-can-shi-jie",
+  "label": "维克多·雨果《悲惨世界》",
+  "author": "维克多·雨果",
+  "title": "悲惨世界",
+  "subject": "文学",
+  "src": "维克多·雨果《悲惨世界》.md"
+ },
+ {
+  "idx": "p060",
+  "dir": "p060-wen-xue-de-yi-shu-zuo-pin",
+  "label": "罗曼·英加登《文学的艺术作品》",
+  "author": "罗曼·英加登",
+  "title": "文学的艺术作品",
+  "subject": "文学",
+  "src": "罗曼·英加登《文学的艺术作品》Y.md"
+ },
+ {
+  "idx": "p061",
+  "dir": "p061-san-guo-yan-yi",
+  "label": "罗贯中《三国演义》",
+  "author": "罗贯中",
+  "title": "三国演义",
+  "subject": "文学",
+  "src": "罗贯中《三国演义》.md"
+ },
+ {
+  "idx": "p062",
+  "dir": "p062-yi-li-ya-te",
+  "label": "荷马《伊利亚特》",
+  "author": "荷马",
+  "title": "伊利亚特",
+  "subject": "文学",
+  "src": "荷马《伊利亚特》Y.md"
+ },
+ {
+  "idx": "p063",
+  "dir": "p063-ao-de-sai",
+  "label": "荷马《奥德赛》",
+  "author": "荷马",
+  "title": "奥德赛",
+  "subject": "文学",
+  "src": "荷马《奥德赛》Y.md"
+ },
+ {
+  "idx": "p064",
+  "dir": "p064-wa",
+  "label": "莫言《蛙》",
+  "author": "莫言",
+  "title": "蛙",
+  "subject": "文学",
+  "src": "莫言《蛙》.md"
+ },
+ {
+  "idx": "p065",
+  "dir": "p065-you-li-xi-si",
+  "label": "詹姆斯·乔伊斯《尤利西斯》",
+  "author": "詹姆斯·乔伊斯",
+  "title": "尤利西斯",
+  "subject": "文学",
+  "src": "詹姆斯·乔伊斯《尤利西斯》.md"
+ },
+ {
+  "idx": "p066",
+  "dir": "p066-chan-hui-lu",
+  "label": "让-雅克·卢梭《忏悔录》",
+  "author": "让-雅克·卢梭",
+  "title": "忏悔录",
+  "subject": "文学",
+  "src": "让-雅克·卢梭《忏悔录》Y.md"
+ },
+ {
+  "idx": "p067",
+  "dir": "p067-pi-ping-de-jie-pou",
+  "label": "诺斯罗普·弗莱《批评的解剖》",
+  "author": "诺斯罗普·弗莱",
+  "title": "批评的解剖",
+  "subject": "文学",
+  "src": "诺斯罗普·弗莱《批评的解剖》SY.md"
+ },
+ {
+  "idx": "p068",
+  "dir": "p068-xiao-jing-fen-cha-de-hua-yuan",
+  "label": "豪尔赫·路易斯·博尔赫斯《小径分岔的花园》",
+  "author": "豪尔赫·路易斯·博尔赫斯",
+  "title": "小径分岔的花园",
+  "subject": "文学",
+  "src": "豪尔赫·路易斯·博尔赫斯《小径分岔的花园》.md"
+ },
+ {
+  "idx": "p069",
+  "dir": "p069-ka-la-ma-zuo-fu-xiong-di",
+  "label": "费奥多尔·陀思妥耶夫斯基《卡拉马佐夫兄弟》",
+  "author": "费奥多尔·陀思妥耶夫斯基",
+  "title": "卡拉马佐夫兄弟",
+  "subject": "文学",
+  "src": "费奥多尔·陀思妥耶夫斯基《卡拉马佐夫兄弟》.md"
+ },
+ {
+  "idx": "p070",
+  "dir": "p070-zui-yu-fa",
+  "label": "费奥多尔·陀思妥耶夫斯基《罪与罚》",
+  "author": "费奥多尔·陀思妥耶夫斯基",
+  "title": "罪与罚",
+  "subject": "文学",
+  "src": "费奥多尔·陀思妥耶夫斯基《罪与罚》.md"
+ },
+ {
+  "idx": "p071",
+  "dir": "p071-de-mi-an--pang-huang-shao-nian-shi",
+  "label": "赫尔曼·黑塞《德米安：彷徨少年时》",
+  "author": "赫尔曼·黑塞",
+  "title": "德米安：彷徨少年时",
+  "subject": "文学",
+  "src": "赫尔曼·黑塞《德米安：彷徨少年时》.md"
+ },
+ {
+  "idx": "p072",
+  "dir": "p072-gong-zuo-yu-shi-ri",
+  "label": "赫西俄德《工作与时日》",
+  "author": "赫西俄德",
+  "title": "工作与时日",
+  "subject": "文学",
+  "src": "赫西俄德《工作与时日》Y.md"
+ },
+ {
+  "idx": "p073",
+  "dir": "p073-shen-pu",
+  "label": "赫西俄德《神谱》",
+  "author": "赫西俄德",
+  "title": "神谱",
+  "subject": "文学",
+  "src": "赫西俄德《神谱》Y.md"
+ },
+ {
+  "idx": "p074",
+  "dir": "p074-ju-wai-ren",
+  "label": "阿尔贝·加缪《局外人》",
+  "author": "阿尔贝·加缪",
+  "title": "局外人",
+  "subject": "文学",
+  "src": "阿尔贝·加缪《局外人》.md"
+ },
+ {
+  "idx": "p075",
+  "dir": "p075-wen-xue-li-lun",
+  "label": "韦勒克、沃伦《文学理论》",
+  "author": "韦勒克、沃伦",
+  "title": "文学理论",
+  "subject": "文学",
+  "src": "韦勒克、沃伦《文学理论》LY.md"
+ },
+ {
+  "idx": "p076",
+  "dir": "p076-zhui-yi-shi-shui-nian-hua",
+  "label": "马塞尔·普鲁斯特《追忆似水年华》",
+  "author": "马塞尔·普鲁斯特",
+  "title": "追忆似水年华",
+  "subject": "文学",
+  "src": "马塞尔·普鲁斯特《追忆似水年华》.md"
+ },
+ {
+  "idx": "p077",
+  "dir": "p077-na-han",
+  "label": "鲁迅《呐喊》",
+  "author": "鲁迅",
+  "title": "呐喊",
+  "subject": "文学",
+  "src": "鲁迅《呐喊》.md"
+ }
+]
