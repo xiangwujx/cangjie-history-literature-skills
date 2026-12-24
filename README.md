@@ -42,8 +42,8 @@ git add -A && git commit -m "…" && git push
 | 014 | 历史学 | 安托万·普罗斯特《历史学十二讲》 | 已蒸馏 7 张 | `books/p014-li-shi-xue-shi-er-jiang/` |
 | 015 | 历史学 | 崔瑞德、费正清《剑桥中国史》 | 已蒸馏 7 张 | `books/p015-jian-qiao-zhong-guo-shi/` |
 | 016 | 历史学 | 希罗多德《历史》 | 待蒸馏 | `books/p016-li-shi/` |
-| 017 | 历史学 | 托尼·朱特《战后欧洲史》 | 待蒸馏 | `books/p017-zhan-hou-ou-zhou-shi/` |
-| 018 | 历史学 | 斯塔夫里阿诺斯《全球通史》 | 待蒸馏 | `books/p018-quan-qiu-tong-shi/` |
+| 017 | 历史学 | 托尼·朱特《战后欧洲史》 | 已蒸馏 7 张 | `books/p017-zhan-hou-ou-zhou-shi/` |
+| 018 | 历史学 | 斯塔夫里阿诺斯《全球通史》 | 已蒸馏 7 张 | `books/p018-quan-qiu-tong-shi/` |
 | 019 | 历史学 | 斯蒂芬·茨威格《人类群星闪耀时》 | 待蒸馏 | `books/p019-ren-lei-qun-xing-shan-yao-shi/` |
 | 020 | 历史学 | 比尔·布莱森《万物简史》 | 待蒸馏 | `books/p020-wan-wu-jian-shi/` |
 | 021 | 历史学 | 沟口雄三《中国前近代思想的演变》 | 待蒸馏 | `books/p021-zhong-guo-qian-jin-dai-si-xiang-de-yan-bian/` |
