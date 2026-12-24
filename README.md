@@ -115,9 +115,9 @@ git add -A && git commit -m "…" && git push
 | 078 | 考古学与文化遗产 | 伊恩·霍德《阅读过去：当代考古学的诠释方法》 | 已蒸馏 7 张 | `books/p078-yue-du-guo-qu--dang-dai-kao-gu-xue-de-quan-shi-fang-fa/` |
 | 079 | 考古学与文化遗产 | 保罗·巴恩（编）《剑桥插图考古史》 | 已蒸馏 7 张 | `books/p079-jian-qiao-cha-tu-kao-gu-shi/` |
 | 080 | 考古学与文化遗产 | 刘莉、陈星灿《中国考古学：旧石器时代晚期至青铜时代早期》 | 已蒸馏 7 张 | `books/p080-zhong-guo-kao-gu-xue--jiu-shi-qi-shi-dai-wan-qi-zhi-qing-to/` |
-| 081 | 考古学与文化遗产 | 夏鼐《考古学论文集》 | 待蒸馏 | `books/p081-kao-gu-xue-lun-wen-ji/` |
-| 082 | 考古学与文化遗产 | 布鲁斯·特里格《考古学思想史》 | 待蒸馏 | `books/p082-kao-gu-xue-si-xiang-shi/` |
-| 083 | 考古学与文化遗产 | 彼得·德鲁特《田野考古学导论》 | 待蒸馏 | `books/p083-tian-ye-kao-gu-xue-dao-lun/` |
+| 081 | 考古学与文化遗产 | 夏鼐《考古学论文集》 | 已蒸馏 7 张 | `books/p081-kao-gu-xue-lun-wen-ji/` |
+| 082 | 考古学与文化遗产 | 布鲁斯·特里格《考古学思想史》 | 已蒸馏 7 张 | `books/p082-kao-gu-xue-si-xiang-shi/` |
+| 083 | 考古学与文化遗产 | 彼得·德鲁特《田野考古学导论》 | 已蒸馏 7 张 | `books/p083-tian-ye-kao-gu-xue-dao-lun/` |
 | 084 | 考古学与文化遗产 | 爱德华·班宁《考古学家的实验室：考古证据分析》 | 待蒸馏 | `books/p084-kao-gu-xue-jia-de-shi-yan-shi--kao-gu-zheng-ju-fen-xi/` |
 | 085 | 考古学与文化遗产 | 科林·伦福儒、保罗·巴恩《考古学：理论、方法与实践》 | 待蒸馏 | `books/p085-kao-gu-xue--li-lun--fang-fa-yu-shi-jian/` |
 | 086 | 考古学与文化遗产 | 约翰·卡曼《考古学与遗产》 | 待蒸馏 | `books/p086-kao-gu-xue-yu-yi-chan/` |
