@@ -60,7 +60,7 @@ git add -A && git commit -m "…" && git push
 | 032 | 历史学 | 葛兆光《中国思想史》 | 已蒸馏 7 张 | `books/p032-zhong-guo-si-xiang-shi/` |
 | 033 | 历史学 | 费尔南·布罗代尔《地中海史》 | 已蒸馏 7 张 | `books/p033-di-zhong-hai-shi/` |
 | 034 | 历史学 | 贾雷德·戴蒙德《枪炮、病菌与钢铁》 | 待蒸馏 | `books/p034-qiang-pao--bing-jun-yu-gang-tie/` |
-| 035 | 历史学 | 赫伯特·巴特菲尔德《历史的辉格解释》 | 待蒸馏 | `books/p035-li-shi-de-hui-ge-jie-shi/` |
+| 035 | 历史学 | 赫伯特·巴特菲尔德《历史的辉格解释》 | 已蒸馏 7 张 | `books/p035-li-shi-de-hui-ge-jie-shi/` |
 | 036 | 历史学 | 赫尔曼·保罗《过去是什么：历史理论的关键问题》 | 待蒸馏 | `books/p036-guo-qu-shi-shen-me--li-shi-li-lun-de-guan-jian-wen-ti/` |
 | 037 | 历史学 | 钱穆《国史大纲》 | 待蒸馏 | `books/p037-guo-shi-da-gang/` |
 | 038 | 历史学 | 阿诺德·汤因比《历史研究》 | 待蒸馏 | `books/p038-li-shi-yan-jiu/` |
