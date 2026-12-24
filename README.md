@@ -74,9 +74,9 @@ git add -A && git commit -m "…" && git push
 | 046 | 文学 | 奥诺雷·德·巴尔扎克《人间喜剧》 | 已蒸馏 7 张 | `books/p046-ren-jian-xi-ju/` |
 | 047 | 文学 | 威廉·莎士比亚《哈姆雷特》 | 已蒸馏 7 张 | `books/p047-ha-mu-lei-te/` |
 | 048 | 文学 | 威廉·莎士比亚《李尔王》 | 已蒸馏 7 张 | `books/p048-li-er-wang/` |
-| 049 | 文学 | 川端康成《雪国》 | 待蒸馏 | `books/p049-xue-guo/` |
-| 050 | 文学 | 弗朗茨·卡夫卡《变形记》 | 待蒸馏 | `books/p050-bian-xing-ji/` |
-| 051 | 文学 | 文聘元《西方文学简史》 | 待蒸馏 | `books/p051-xi-fang-wen-xue-jian-shi/` |
+| 049 | 文学 | 川端康成《雪国》 | 已蒸馏 7 张 | `books/p049-xue-guo/` |
+| 050 | 文学 | 弗朗茨·卡夫卡《变形记》 | 已蒸馏 7 张 | `books/p050-bian-xing-ji/` |
+| 051 | 文学 | 文聘元《西方文学简史》 | 已蒸馏 7 张 | `books/p051-xi-fang-wen-xue-jian-shi/` |
 | 052 | 文学 | 施耐庵《水浒传》 | 待蒸馏 | `books/p052-shui-hu-zhuan/` |
 | 053 | 文学 | 曹雪芹《红楼梦》 | 待蒸馏 | `books/p053-hong-lou-meng/` |
 | 054 | 文学 | 沈从文《边城》 | 待蒸馏 | `books/p054-bian-cheng/` |
