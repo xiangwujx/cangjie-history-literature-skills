@@ -48,7 +48,7 @@ git add -A && git commit -m "…" && git push
 | 020 | 历史学 | 比尔·布莱森《万物简史》 | 已蒸馏 7 张 | `books/p020-wan-wu-jian-shi/` |
 | 021 | 历史学 | 沟口雄三《中国前近代思想的演变》 | 待蒸馏 | `books/p021-zhong-guo-qian-jin-dai-si-xiang-de-yan-bian/` |
 | 022 | 历史学 | 海登·怀特《元史学：十九世纪欧洲的历史想象》 | 待蒸馏 | `books/p022-yuan-shi-xue--shi-jiu-shi-ji-ou-zhou-de-li-shi-xiang-xiang/` |
-| 023 | 历史学 | 爱德华·吉本《罗马帝国衰亡史》 | 待蒸馏 | `books/p023-luo-ma-di-guo-shuai-wang-shi/` |
+| 023 | 历史学 | 爱德华·吉本《罗马帝国衰亡史》 | 已蒸馏 7 张 | `books/p023-luo-ma-di-guo-shuai-wang-shi/` |
 | 024 | 历史学 | 爱德华·霍列特·卡尔《历史是什么？》 | 待蒸馏 | `books/p024-li-shi-shi-shen-me-/` |
 | 025 | 历史学 | 王家范《中国历史通论》 | 待蒸馏 | `books/p025-zhong-guo-li-shi-tong-lun/` |
 | 026 | 历史学 | 王家范《百年颠沛与千年往复》 | 待蒸馏 | `books/p026-bai-nian-dian-pei-yu-qian-nian-wang-fu/` |
