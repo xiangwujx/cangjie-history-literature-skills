@@ -71,9 +71,9 @@ git add -A && git commit -m "…" && git push
 | 043 | 文学 | 列夫·尼古拉耶维奇·托尔斯泰《战争与和平》 | 已蒸馏 7 张 | `books/p043-zhan-zheng-yu-he-ping/` |
 | 044 | 文学 | 刘慈欣《三体全集》 | 已蒸馏 7 张 | `books/p044-san-ti-quan-ji/` |
 | 045 | 文学 | 加西亚·马尔克斯《百年孤独》 | 已蒸馏 7 张 | `books/p045-bai-nian-gu-du/` |
-| 046 | 文学 | 奥诺雷·德·巴尔扎克《人间喜剧》 | 待蒸馏 | `books/p046-ren-jian-xi-ju/` |
-| 047 | 文学 | 威廉·莎士比亚《哈姆雷特》 | 待蒸馏 | `books/p047-ha-mu-lei-te/` |
-| 048 | 文学 | 威廉·莎士比亚《李尔王》 | 待蒸馏 | `books/p048-li-er-wang/` |
+| 046 | 文学 | 奥诺雷·德·巴尔扎克《人间喜剧》 | 已蒸馏 7 张 | `books/p046-ren-jian-xi-ju/` |
+| 047 | 文学 | 威廉·莎士比亚《哈姆雷特》 | 已蒸馏 7 张 | `books/p047-ha-mu-lei-te/` |
+| 048 | 文学 | 威廉·莎士比亚《李尔王》 | 已蒸馏 7 张 | `books/p048-li-er-wang/` |
 | 049 | 文学 | 川端康成《雪国》 | 待蒸馏 | `books/p049-xue-guo/` |
 | 050 | 文学 | 弗朗茨·卡夫卡《变形记》 | 待蒸馏 | `books/p050-bian-xing-ji/` |
 | 051 | 文学 | 文聘元《西方文学简史》 | 待蒸馏 | `books/p051-xi-fang-wen-xue-jian-shi/` |
