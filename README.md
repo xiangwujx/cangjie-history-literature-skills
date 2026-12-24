@@ -50,9 +50,9 @@ git add -A && git commit -m "…" && git push
 | 022 | 历史学 | 海登·怀特《元史学：十九世纪欧洲的历史想象》 | 待蒸馏 | `books/p022-yuan-shi-xue--shi-jiu-shi-ji-ou-zhou-de-li-shi-xiang-xiang/` |
 | 023 | 历史学 | 爱德华·吉本《罗马帝国衰亡史》 | 已蒸馏 7 张 | `books/p023-luo-ma-di-guo-shuai-wang-shi/` |
 | 024 | 历史学 | 爱德华·霍列特·卡尔《历史是什么？》 | 待蒸馏 | `books/p024-li-shi-shi-shen-me-/` |
-| 025 | 历史学 | 王家范《中国历史通论》 | 待蒸馏 | `books/p025-zhong-guo-li-shi-tong-lun/` |
-| 026 | 历史学 | 王家范《百年颠沛与千年往复》 | 待蒸馏 | `books/p026-bai-nian-dian-pei-yu-qian-nian-wang-fu/` |
-| 027 | 历史学 | 田余庆《东晋门阀政治》 | 待蒸馏 | `books/p027-dong-jin-men-fa-zheng-zhi/` |
+| 025 | 历史学 | 王家范《中国历史通论》 | 已蒸馏 9 张 | `books/p025-zhong-guo-li-shi-tong-lun/` |
+| 026 | 历史学 | 王家范《百年颠沛与千年往复》 | 已蒸馏 8 张 | `books/p026-bai-nian-dian-pei-yu-qian-nian-wang-fu/` |
+| 027 | 历史学 | 田余庆《东晋门阀政治》 | 已蒸馏 8 张 | `books/p027-dong-jin-men-fa-zheng-zhi/` |
 | 028 | 历史学 | 米歇尔·德·塞尔托《历史的书写》 | 待蒸馏 | `books/p028-li-shi-de-shu-xie/` |
 | 029 | 历史学 | 约克·阿克维德《动物眼中的人类史》 | 待蒸馏 | `books/p029-dong-wu-yan-zhong-de-ren-lei-shi/` |
 | 030 | 历史学 | 罗宾·乔治·柯林武德《历史的观念》 | 待蒸馏 | `books/p030-li-shi-de-guan-nian/` |
