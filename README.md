@@ -101,6 +101,6 @@ git add -A && git commit -m "…" && git push
 | 073 | 文学 | 赫西俄德《神谱》 | 已蒸馏 7 张 | `books/p073-shen-pu/` |
 | 074 | 文学 | 阿尔贝·加缪《局外人》 | 已蒸馏 7 张 | `books/p074-ju-wai-ren/` |
 | 075 | 文学 | 韦勒克、沃伦《文学理论》 | 待蒸馏 | `books/p075-wen-xue-li-lun/` |
-| 076 | 文学 | 马塞尔·普鲁斯特《追忆似水年华》 | 待蒸馏 | `books/p076-zhui-yi-shi-shui-nian-hua/` |
-| 077 | 文学 | 鲁迅《呐喊》 | 待蒸馏 | `books/p077-na-han/` |
+| 076 | 文学 | 马塞尔·普鲁斯特《追忆似水年华》 | 已蒸馏 7 张 | `books/p076-zhui-yi-shi-shui-nian-hua/` |
+| 077 | 文学 | 鲁迅《呐喊》 | 已蒸馏 7 张 | `books/p077-na-han/` |
 
