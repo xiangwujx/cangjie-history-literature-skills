@@ -1,6 +1,6 @@
 # Skill 索引 · 仓颉历史学与文学 Skill 库
 
-- 状态：全库完成（2026-12-24），77 册已全部蒸馏。
+- 状态：全库完成（2026-12-24）。历史学＋文学 77 册、考古学与文化遗产 15 册，共 92 册。
 - 卡片数的权威口径：`books/<dir>/SKILL-INDEX.md` 与根 `README.md` 规模总表。
 
 ## 历史学（41 册）
@@ -89,6 +89,26 @@
 | p075 | 韦勒克、沃伦《文学理论》 | 7 | `books/p075-wen-xue-li-lun/SKILL-INDEX.md` |
 | p076 | 马塞尔·普鲁斯特《追忆似水年华》 | 7 | `books/p076-zhui-yi-shi-shui-nian-hua/SKILL-INDEX.md` |
 | p077 | 鲁迅《呐喊》 | 7 | `books/p077-na-han/SKILL-INDEX.md` |
+
+## 考古学与文化遗产（15 册）
+
+| # | 书目 | 卡数 | 册索引 |
+|---|---|---|---|
+| p078 | 伊恩·霍德《阅读过去：当代考古学的诠释方法》 | 7 | `books/p078-yue-du-guo-qu--dang-dai-kao-gu-xue-de-quan-shi-fang-fa/SKILL-INDEX.md` |
+| p079 | 保罗·巴恩（编）《剑桥插图考古史》 | 7 | `books/p079-jian-qiao-cha-tu-kao-gu-shi/SKILL-INDEX.md` |
+| p080 | 刘莉、陈星灿《中国考古学：旧石器时代晚期至青铜时代早期》 | 7 | `books/p080-zhong-guo-kao-gu-xue--jiu-shi-qi-shi-dai-wan-qi-zhi-qing-to/SKILL-INDEX.md` |
+| p081 | 夏鼐《考古学论文集》 | 7 | `books/p081-kao-gu-xue-lun-wen-ji/SKILL-INDEX.md` |
+| p082 | 布鲁斯·特里格《考古学思想史》 | 7 | `books/p082-kao-gu-xue-si-xiang-shi/SKILL-INDEX.md` |
+| p083 | 彼得·德鲁特《田野考古学导论》 | 7 | `books/p083-tian-ye-kao-gu-xue-dao-lun/SKILL-INDEX.md` |
+| p084 | 爱德华·班宁《考古学家的实验室：考古证据分析》 | 7 | `books/p084-kao-gu-xue-jia-de-shi-yan-shi--kao-gu-zheng-ju-fen-xi/SKILL-INDEX.md` |
+| p085 | 科林·伦福儒、保罗·巴恩《考古学：理论、方法与实践》 | 7 | `books/p085-kao-gu-xue--li-lun--fang-fa-yu-shi-jian/SKILL-INDEX.md` |
+| p086 | 约翰·卡曼《考古学与遗产》 | 7 | `books/p086-kao-gu-xue-yu-yi-chan/SKILL-INDEX.md` |
+| p087 | 罗德尼·哈里森等《遗产的未来：自然与文化遗产实践的比较路径》 | 7 | `books/p087-yi-chan-de-wei-lai--zi-ran-yu-wen-hua-yi-chan-shi-jian-de-b/SKILL-INDEX.md` |
+| p088 | 莎伦·麦克唐纳（编）《博物馆研究手册》 | 7 | `books/p088-bo-wu-guan-yan-jiu-shou-ce/SKILL-INDEX.md` |
+| p089 | 菲利普·巴克《考古发掘技术》 | 7 | `books/p089-kao-gu-fa-jue-ji-shu/SKILL-INDEX.md` |
+| p090 | 詹姆斯·迪茨《被遗忘的小事：美国历史考古学》 | 7 | `books/p090-bei-yi-wang-de-xiao-shi--mei-guo-li-shi-kao-gu-xue/SKILL-INDEX.md` |
+| p091 | 迈克尔·尚克斯、克里斯托弗·蒂利《重构考古学：理论与实践》 | 7 | `books/p091-zhong-gou-kao-gu-xue--li-lun-yu-shi-jian/SKILL-INDEX.md` |
+| p092 | 马修·约翰逊《考古学理论导论》 | 7 | `books/p092-kao-gu-xue-li-lun-dao-lun/SKILL-INDEX.md` |
 
 ## 使用方式
 
