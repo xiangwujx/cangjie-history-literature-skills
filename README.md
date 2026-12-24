@@ -32,9 +32,9 @@ git add -A && git commit -m "…" && git push
 | 004 | 历史学 | 入江昭《全球史与跨国史》 | 已蒸馏 7 张 | `books/p004-quan-qiu-shi-yu-kua-guo-shi/` |
 | 005 | 历史学 | 加藤祐三等《亚洲与欧美世界》 | 已蒸馏 7 张 | `books/p005-ya-zhou-yu-ou-mei-shi-jie/` |
 | 006 | 历史学 | 卜正民《哈佛中国史》 | 已蒸馏 7 张 | `books/p006-ha-fo-zhong-guo-shi/` |
-| 007 | 历史学 | 司马光《资治通鉴》 | 待蒸馏 | `books/p007-zi-zhi-tong-jian/` |
-| 008 | 历史学 | 司马迁《史记》 | 待蒸馏 | `books/p008-shi-ji/` |
-| 009 | 历史学 | 吕思勉《中国通史》 | 待蒸馏 | `books/p009-zhong-guo-tong-shi/` |
+| 007 | 历史学 | 司马光《资治通鉴》 | 已蒸馏 7 张 | `books/p007-zi-zhi-tong-jian/` |
+| 008 | 历史学 | 司马迁《史记》 | 已蒸馏 7 张 | `books/p008-shi-ji/` |
+| 009 | 历史学 | 吕思勉《中国通史》 | 已蒸馏 7 张 | `books/p009-zhong-guo-tong-shi/` |
 | 010 | 历史学 | 埃里克·霍布斯鲍姆《年代四部曲》 | 待蒸馏 | `books/p010-nian-dai-si-bu-qu/` |
 | 011 | 历史学 | 埃里克·霍布斯鲍姆《极端的年代》 | 待蒸馏 | `books/p011-ji-duan-de-nian-dai/` |
 | 012 | 历史学 | 塞巴斯蒂安·康拉德《什么是全球史？》 | 待蒸馏 | `books/p012-shen-me-shi-quan-qiu-shi-/` |
