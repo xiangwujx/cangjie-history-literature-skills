@@ -37,19 +37,19 @@ git add -A && git commit -m "…" && git push
 | 009 | 历史学 | 吕思勉《中国通史》 | 已蒸馏 7 张 | `books/p009-zhong-guo-tong-shi/` |
 | 010 | 历史学 | 埃里克·霍布斯鲍姆《年代四部曲》 | 已蒸馏 7 张 | `books/p010-nian-dai-si-bu-qu/` |
 | 011 | 历史学 | 埃里克·霍布斯鲍姆《极端的年代》 | 已蒸馏 7 张 | `books/p011-ji-duan-de-nian-dai/` |
-| 012 | 历史学 | 塞巴斯蒂安·康拉德《什么是全球史？》 | 待蒸馏 | `books/p012-shen-me-shi-quan-qiu-shi-/` |
+| 012 | 历史学 | 塞巴斯蒂安·康拉德《什么是全球史？》 | 已蒸馏 7 张 | `books/p012-shen-me-shi-quan-qiu-shi-/` |
 | 013 | 历史学 | 威廉·麦克尼尔《西方的兴起》 | 已蒸馏 7 张 | `books/p013-xi-fang-de-xing-qi/` |
 | 014 | 历史学 | 安托万·普罗斯特《历史学十二讲》 | 已蒸馏 7 张 | `books/p014-li-shi-xue-shi-er-jiang/` |
 | 015 | 历史学 | 崔瑞德、费正清《剑桥中国史》 | 已蒸馏 7 张 | `books/p015-jian-qiao-zhong-guo-shi/` |
-| 016 | 历史学 | 希罗多德《历史》 | 待蒸馏 | `books/p016-li-shi/` |
+| 016 | 历史学 | 希罗多德《历史》 | 已蒸馏 7 张 | `books/p016-li-shi/` |
 | 017 | 历史学 | 托尼·朱特《战后欧洲史》 | 已蒸馏 7 张 | `books/p017-zhan-hou-ou-zhou-shi/` |
 | 018 | 历史学 | 斯塔夫里阿诺斯《全球通史》 | 已蒸馏 7 张 | `books/p018-quan-qiu-tong-shi/` |
 | 019 | 历史学 | 斯蒂芬·茨威格《人类群星闪耀时》 | 已蒸馏 7 张 | `books/p019-ren-lei-qun-xing-shan-yao-shi/` |
 | 020 | 历史学 | 比尔·布莱森《万物简史》 | 已蒸馏 7 张 | `books/p020-wan-wu-jian-shi/` |
-| 021 | 历史学 | 沟口雄三《中国前近代思想的演变》 | 待蒸馏 | `books/p021-zhong-guo-qian-jin-dai-si-xiang-de-yan-bian/` |
-| 022 | 历史学 | 海登·怀特《元史学：十九世纪欧洲的历史想象》 | 待蒸馏 | `books/p022-yuan-shi-xue--shi-jiu-shi-ji-ou-zhou-de-li-shi-xiang-xiang/` |
+| 021 | 历史学 | 沟口雄三《中国前近代思想的演变》 | 已蒸馏 7 张 | `books/p021-zhong-guo-qian-jin-dai-si-xiang-de-yan-bian/` |
+| 022 | 历史学 | 海登·怀特《元史学：十九世纪欧洲的历史想象》 | 已蒸馏 7 张 | `books/p022-yuan-shi-xue--shi-jiu-shi-ji-ou-zhou-de-li-shi-xiang-xiang/` |
 | 023 | 历史学 | 爱德华·吉本《罗马帝国衰亡史》 | 已蒸馏 7 张 | `books/p023-luo-ma-di-guo-shuai-wang-shi/` |
-| 024 | 历史学 | 爱德华·霍列特·卡尔《历史是什么？》 | 待蒸馏 | `books/p024-li-shi-shi-shen-me-/` |
+| 024 | 历史学 | 爱德华·霍列特·卡尔《历史是什么？》 | 已蒸馏 7 张 | `books/p024-li-shi-shi-shen-me-/` |
 | 025 | 历史学 | 王家范《中国历史通论》 | 已蒸馏 9 张 | `books/p025-zhong-guo-li-shi-tong-lun/` |
 | 026 | 历史学 | 王家范《百年颠沛与千年往复》 | 已蒸馏 8 张 | `books/p026-bai-nian-dian-pei-yu-qian-nian-wang-fu/` |
 | 027 | 历史学 | 田余庆《东晋门阀政治》 | 已蒸馏 8 张 | `books/p027-dong-jin-men-fa-zheng-zhi/` |
@@ -59,13 +59,13 @@ git add -A && git commit -m "…" && git push
 | 031 | 历史学 | 肯尼斯·彭慕兰《大分流》 | 已蒸馏 7 张 | `books/p031-da-fen-liu/` |
 | 032 | 历史学 | 葛兆光《中国思想史》 | 已蒸馏 7 张 | `books/p032-zhong-guo-si-xiang-shi/` |
 | 033 | 历史学 | 费尔南·布罗代尔《地中海史》 | 已蒸馏 7 张 | `books/p033-di-zhong-hai-shi/` |
-| 034 | 历史学 | 贾雷德·戴蒙德《枪炮、病菌与钢铁》 | 待蒸馏 | `books/p034-qiang-pao--bing-jun-yu-gang-tie/` |
+| 034 | 历史学 | 贾雷德·戴蒙德《枪炮、病菌与钢铁》 | 已蒸馏 7 张 | `books/p034-qiang-pao--bing-jun-yu-gang-tie/` |
 | 035 | 历史学 | 赫伯特·巴特菲尔德《历史的辉格解释》 | 已蒸馏 7 张 | `books/p035-li-shi-de-hui-ge-jie-shi/` |
-| 036 | 历史学 | 赫尔曼·保罗《过去是什么：历史理论的关键问题》 | 待蒸馏 | `books/p036-guo-qu-shi-shen-me--li-shi-li-lun-de-guan-jian-wen-ti/` |
+| 036 | 历史学 | 赫尔曼·保罗《过去是什么：历史理论的关键问题》 | 已蒸馏 7 张 | `books/p036-guo-qu-shi-shen-me--li-shi-li-lun-de-guan-jian-wen-ti/` |
 | 037 | 历史学 | 钱穆《国史大纲》 | 已蒸馏 7 张 | `books/p037-guo-shi-da-gang/` |
 | 038 | 历史学 | 阿诺德·汤因比《历史研究》 | 已蒸馏 7 张 | `books/p038-li-shi-yan-jiu/` |
-| 039 | 历史学 | 陈寅恪《隋唐制度渊源略论稿》 | 待蒸馏 | `books/p039-sui-tang-zhi-du-yuan-yuan-lve-lun-gao/` |
-| 040 | 历史学 | 马克·布洛赫《历史学家的技艺》 | 待蒸馏 | `books/p040-li-shi-xue-jia-de-ji-yi/` |
+| 039 | 历史学 | 陈寅恪《隋唐制度渊源略论稿》 | 已蒸馏 7 张 | `books/p039-sui-tang-zhi-du-yuan-yuan-lve-lun-gao/` |
+| 040 | 历史学 | 马克·布洛赫《历史学家的技艺》 | 已蒸馏 7 张 | `books/p040-li-shi-xue-jia-de-ji-yi/` |
 | 041 | 历史学 | 黄仁宇《中国大历史》 | 已蒸馏 7 张 | `books/p041-zhong-guo-da-li-shi/` |
 | 042 | 文学 | 但丁·阿利吉耶里《神曲》 | 已蒸馏 7 张 | `books/p042-shen-qu/` |
 | 043 | 文学 | 列夫·尼古拉耶维奇·托尔斯泰《战争与和平》 | 已蒸馏 7 张 | `books/p043-zhan-zheng-yu-he-ping/` |
@@ -93,14 +93,15 @@ git add -A && git commit -m "…" && git push
 | 065 | 文学 | 詹姆斯·乔伊斯《尤利西斯》 | 已蒸馏 7 张 | `books/p065-you-li-xi-si/` |
 | 066 | 文学 | 让-雅克·卢梭《忏悔录》 | 已蒸馏 7 张 | `books/p066-chan-hui-lu/` |
 | 067 | 文学 | 诺斯罗普·弗莱《批评的解剖》 | 已蒸馏 7 张 | `books/p067-pi-ping-de-jie-pou/` |
-| 068 | 文学 | 豪尔赫·路易斯·博尔赫斯《小径分岔的花园》 | 已蒸馏 6 张 | `books/p068-xiao-jing-fen-cha-de-hua-yuan/` |
-| 069 | 文学 | 费奥多尔·陀思妥耶夫斯基《卡拉马佐夫兄弟》 | 已蒸馏 6 张 | `books/p069-ka-la-ma-zuo-fu-xiong-di/` |
+| 068 | 文学 | 豪尔赫·路易斯·博尔赫斯《小径分岔的花园》 | 已蒸馏 7 张 | `books/p068-xiao-jing-fen-cha-de-hua-yuan/` |
+| 069 | 文学 | 费奥多尔·陀思妥耶夫斯基《卡拉马佐夫兄弟》 | 已蒸馏 7 张 | `books/p069-ka-la-ma-zuo-fu-xiong-di/` |
 | 070 | 文学 | 费奥多尔·陀思妥耶夫斯基《罪与罚》 | 已蒸馏 7 张 | `books/p070-zui-yu-fa/` |
 | 071 | 文学 | 赫尔曼·黑塞《德米安：彷徨少年时》 | 已蒸馏 7 张 | `books/p071-de-mi-an--pang-huang-shao-nian-shi/` |
 | 072 | 文学 | 赫西俄德《工作与时日》 | 已蒸馏 7 张 | `books/p072-gong-zuo-yu-shi-ri/` |
 | 073 | 文学 | 赫西俄德《神谱》 | 已蒸馏 7 张 | `books/p073-shen-pu/` |
 | 074 | 文学 | 阿尔贝·加缪《局外人》 | 已蒸馏 7 张 | `books/p074-ju-wai-ren/` |
-| 075 | 文学 | 韦勒克、沃伦《文学理论》 | 待蒸馏 | `books/p075-wen-xue-li-lun/` |
+| 075 | 文学 | 韦勒克、沃伦《文学理论》 | 已蒸馏 7 张 | `books/p075-wen-xue-li-lun/` |
 | 076 | 文学 | 马塞尔·普鲁斯特《追忆似水年华》 | 已蒸馏 7 张 | `books/p076-zhui-yi-shi-shui-nian-hua/` |
 | 077 | 文学 | 鲁迅《呐喊》 | 已蒸馏 7 张 | `books/p077-na-han/` |
 
+**合计**：77 册已全部蒸馏，共 **544 张 SKILL.md**（历史学 41 册 292 张；文学 36 册 252 张）。
