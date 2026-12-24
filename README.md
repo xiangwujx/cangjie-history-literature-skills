@@ -77,9 +77,9 @@ git add -A && git commit -m "…" && git push
 | 049 | 文学 | 川端康成《雪国》 | 已蒸馏 7 张 | `books/p049-xue-guo/` |
 | 050 | 文学 | 弗朗茨·卡夫卡《变形记》 | 已蒸馏 7 张 | `books/p050-bian-xing-ji/` |
 | 051 | 文学 | 文聘元《西方文学简史》 | 已蒸馏 7 张 | `books/p051-xi-fang-wen-xue-jian-shi/` |
-| 052 | 文学 | 施耐庵《水浒传》 | 待蒸馏 | `books/p052-shui-hu-zhuan/` |
-| 053 | 文学 | 曹雪芹《红楼梦》 | 待蒸馏 | `books/p053-hong-lou-meng/` |
-| 054 | 文学 | 沈从文《边城》 | 待蒸馏 | `books/p054-bian-cheng/` |
+| 052 | 文学 | 施耐庵《水浒传》 | 已蒸馏 7 张 | `books/p052-shui-hu-zhuan/` |
+| 053 | 文学 | 曹雪芹《红楼梦》 | 已蒸馏 7 张 | `books/p053-hong-lou-meng/` |
+| 054 | 文学 | 沈从文《边城》 | 已蒸馏 7 张 | `books/p054-bian-cheng/` |
 | 055 | 文学 | 爱德华·摩根·福斯特《小说面面观》 | 待蒸馏 | `books/p055-xiao-shuo-mian-mian-guan/` |
 | 056 | 文学 | 米格尔·德·塞万提斯《堂吉诃德》 | 待蒸馏 | `books/p056-tang-ji-he-de/` |
 | 057 | 文学 | 紫式部《源氏物语》 | 待蒸馏 | `books/p057-yuan-shi-wu-yu/` |
