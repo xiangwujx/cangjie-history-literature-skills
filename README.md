@@ -26,9 +26,9 @@ git add -A && git commit -m "…" && git push
 
 | # | 学科 | 书目 | 状态 | 目录 |
 |---|---|---|---|---|
-| 001 | 历史学 | 伊曼努尔·沃勒斯坦《现代世界体系》 | 待蒸馏 | `books/p001-xian-dai-shi-jie-ti-xi/` |
-| 002 | 历史学 | 余英时《历史与思想》 | 待蒸馏 | `books/p002-li-shi-yu-si-xiang/` |
-| 003 | 历史学 | 余英时《士与中国文化》 | 待蒸馏 | `books/p003-shi-yu-zhong-guo-wen-hua/` |
+| 001 | 历史学 | 伊曼努尔·沃勒斯坦《现代世界体系》 | 已蒸馏 7 张 | `books/p001-xian-dai-shi-jie-ti-xi/` |
+| 002 | 历史学 | 余英时《历史与思想》 | 已蒸馏 7 张 | `books/p002-li-shi-yu-si-xiang/` |
+| 003 | 历史学 | 余英时《士与中国文化》 | 已蒸馏 7 张 | `books/p003-shi-yu-zhong-guo-wen-hua/` |
 | 004 | 历史学 | 入江昭《全球史与跨国史》 | 待蒸馏 | `books/p004-quan-qiu-shi-yu-kua-guo-shi/` |
 | 005 | 历史学 | 加藤祐三等《亚洲与欧美世界》 | 待蒸馏 | `books/p005-ya-zhou-yu-ou-mei-shi-jie/` |
 | 006 | 历史学 | 卜正民《哈佛中国史》 | 待蒸馏 | `books/p006-ha-fo-zhong-guo-shi/` |
