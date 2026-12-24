@@ -5,7 +5,7 @@ description: |
 source_book: 埃里克·霍布斯鲍姆《年代四部曲》
 source_chapter: 第一至三卷
 tags: [hobsbawm, concept, periodization, cangjie]
-related_skills: [cangjie-quadruple-architecture, cangjie-short-twentieth]
+related_skills: [cangjie-quadruple-architecture, cangjie-bourgeois-century]
 ---
 
 # 漫长的十九世纪：把它当一个整体
@@ -52,7 +52,7 @@ related_skills: [cangjie-quadruple-architecture, cangjie-short-twentieth]
 ## 相关 Skills
 
 - `cangjie-quadruple-architecture`
-- `cangjie-short-twentieth`
+- `cangjie-bourgeois-century`
 
 ## 审计信息
 
