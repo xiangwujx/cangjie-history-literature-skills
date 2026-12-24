@@ -35,8 +35,8 @@ git add -A && git commit -m "…" && git push
 | 007 | 历史学 | 司马光《资治通鉴》 | 已蒸馏 7 张 | `books/p007-zi-zhi-tong-jian/` |
 | 008 | 历史学 | 司马迁《史记》 | 已蒸馏 7 张 | `books/p008-shi-ji/` |
 | 009 | 历史学 | 吕思勉《中国通史》 | 已蒸馏 7 张 | `books/p009-zhong-guo-tong-shi/` |
-| 010 | 历史学 | 埃里克·霍布斯鲍姆《年代四部曲》 | 待蒸馏 | `books/p010-nian-dai-si-bu-qu/` |
-| 011 | 历史学 | 埃里克·霍布斯鲍姆《极端的年代》 | 待蒸馏 | `books/p011-ji-duan-de-nian-dai/` |
+| 010 | 历史学 | 埃里克·霍布斯鲍姆《年代四部曲》 | 已蒸馏 7 张 | `books/p010-nian-dai-si-bu-qu/` |
+| 011 | 历史学 | 埃里克·霍布斯鲍姆《极端的年代》 | 已蒸馏 7 张 | `books/p011-ji-duan-de-nian-dai/` |
 | 012 | 历史学 | 塞巴斯蒂安·康拉德《什么是全球史？》 | 待蒸馏 | `books/p012-shen-me-shi-quan-qiu-shi-/` |
 | 013 | 历史学 | 威廉·麦克尼尔《西方的兴起》 | 待蒸馏 | `books/p013-xi-fang-de-xing-qi/` |
 | 014 | 历史学 | 安托万·普罗斯特《历史学十二讲》 | 待蒸馏 | `books/p014-li-shi-xue-shi-er-jiang/` |
