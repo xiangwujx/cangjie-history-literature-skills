@@ -44,8 +44,8 @@ git add -A && git commit -m "…" && git push
 | 016 | 历史学 | 希罗多德《历史》 | 待蒸馏 | `books/p016-li-shi/` |
 | 017 | 历史学 | 托尼·朱特《战后欧洲史》 | 已蒸馏 7 张 | `books/p017-zhan-hou-ou-zhou-shi/` |
 | 018 | 历史学 | 斯塔夫里阿诺斯《全球通史》 | 已蒸馏 7 张 | `books/p018-quan-qiu-tong-shi/` |
-| 019 | 历史学 | 斯蒂芬·茨威格《人类群星闪耀时》 | 待蒸馏 | `books/p019-ren-lei-qun-xing-shan-yao-shi/` |
-| 020 | 历史学 | 比尔·布莱森《万物简史》 | 待蒸馏 | `books/p020-wan-wu-jian-shi/` |
+| 019 | 历史学 | 斯蒂芬·茨威格《人类群星闪耀时》 | 已蒸馏 7 张 | `books/p019-ren-lei-qun-xing-shan-yao-shi/` |
+| 020 | 历史学 | 比尔·布莱森《万物简史》 | 已蒸馏 7 张 | `books/p020-wan-wu-jian-shi/` |
 | 021 | 历史学 | 沟口雄三《中国前近代思想的演变》 | 待蒸馏 | `books/p021-zhong-guo-qian-jin-dai-si-xiang-de-yan-bian/` |
 | 022 | 历史学 | 海登·怀特《元史学：十九世纪欧洲的历史想象》 | 待蒸馏 | `books/p022-yuan-shi-xue--shi-jiu-shi-ji-ou-zhou-de-li-shi-xiang-xiang/` |
 | 023 | 历史学 | 爱德华·吉本《罗马帝国衰亡史》 | 待蒸馏 | `books/p023-luo-ma-di-guo-shuai-wang-shi/` |
