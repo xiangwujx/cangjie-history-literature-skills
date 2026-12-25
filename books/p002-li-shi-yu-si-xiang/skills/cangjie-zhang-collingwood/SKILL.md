@@ -30,9 +30,9 @@ related_skills: [cangjie-anti-intellectualism, cangjie-anchor-history-and-though
 
 ## E — 可执行步骤
 
-1. 各自还原
-2. 定可比问题
-3. 戒早已说过
+1. 分别核对两位作者的原始文本、问题背景、概念用法与论证目标
+2. 只比较在功能、层次和语境上具有可比性的命题
+3. 对相似性提出反证，检查是否存在概念翻译或语境错置
 4. 判一句：这两个概念的语境一样吗
 
 **预期产出**：还原＋可比＋警戒。
@@ -41,7 +41,7 @@ related_skills: [cangjie-anti-intellectualism, cangjie-anchor-history-and-though
 
 ## B — 边界
 
-★篇题锚点：章实斋与柯灵乌★。
+★篇题确认比较对象；具体比较结论及论证过程须回到该篇和两位作者原始文本核验★。
 
 ### 使用纪律
 
