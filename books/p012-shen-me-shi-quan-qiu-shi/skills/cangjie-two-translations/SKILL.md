@@ -1,7 +1,7 @@
 ---
 name: cangjie-two-translations
 description: |
-  当遇到同一著作的两部中译时使用：三步——先核各译所据底本（英文改写本或德文原书）、说明页码、章序、篇幅皆不对应、再看据此如何避免跨译本混引页码；判据是「底本核对一句＋三者不对应一句＋混引之戒一句」。不适用于译本优劣的总体评价。英文触发：two Chinese translations, one source.
+  当遇到康拉德《什么是全球史？》的两种中文译本时使用：分别核对杜宪兵译本所据英文版和陈浩译本所据德文版；记录其文本底本、章节结构和页码差异；引用时不得把两种底本当作同一版本。不适用于译本优劣的总体评价。英文触发：two Chinese translations, one source.
 source_book: 塞巴斯蒂安·康拉德《什么是全球史？》
 source_chapter: 版本
 tags: [conrad, citation, translation, cangjie]
@@ -18,11 +18,11 @@ related_skills: [cangjie-chapter-only-citation, cangjie-perspective-not-topic]
 
 ## I — 方法论骨架
 
-两个译本，两套页码。
+两种底本，分别核对。
 
-## A1 — 原著中的应用
+## A1 — 来源证据与方法归属
 
-解析稿明列两部中译的译者、出版社与底本（合规说明）。
+本卡属于译本版本辨析与引注管理规范，不是康拉德的全球史研究方法。两种中文译本所据文本不同：杜宪兵译本据英文版，陈浩译本据德文版；因此它们并非严格意义上“同一底本的两种译文”。版本关系须以两译本版权页和译者说明核实。
 
 ## A2 — 触发场景
 
@@ -30,10 +30,10 @@ related_skills: [cangjie-chapter-only-citation, cangjie-perspective-not-topic]
 
 ## E — 可执行步骤
 
-1. 核底本
-2. 说不对应
-3. 戒混引
-4. 判一句：这个页码属哪一本
+1. 分别记录两译本的译者、出版信息及所据原文版本。
+2. 对照目录、章节、段落和页码，确认文本增删或改写差异。
+3. 引用时标明所据译本；需要比较时同时标出英文或德文底本。
+4. 不将一译本的页码、章节编号和译文表述移植到另一译本。
 
 **预期产出**：底本＋不对应＋警戒。
 
@@ -41,7 +41,7 @@ related_skills: [cangjie-chapter-only-citation, cangjie-perspective-not-topic]
 
 ## B — 边界
 
-★杜宪兵译（英文本）／陈浩译（德文本）★。
+★杜宪兵译本据英文版／陈浩译本据德文版；两者底本不同★。
 
 ### 使用纪律
 
