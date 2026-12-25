@@ -53,7 +53,7 @@
 
 | # | 书目 | 卡数 | 册索引 |
 |---|---|---|---|
-| p042 | 但丁·阿利吉耶里《神曲》 | 7 | `books/p042-shen-qu/SKILL-INDEX.md` |
+| p042 | 但丁·阿利吉耶里《神曲》 | 0 | `books/p042-shen-qu/SKILL-INDEX.md` |
 | p043 | 列夫·尼古拉耶维奇·托尔斯泰《战争与和平》 | 7 | `books/p043-zhan-zheng-yu-he-ping/SKILL-INDEX.md` |
 | p044 | 刘慈欣《三体全集》 | 7 | `books/p044-san-ti-quan-ji/SKILL-INDEX.md` |
 | p045 | 加西亚·马尔克斯《百年孤独》 | 7 | `books/p045-bai-nian-gu-du/SKILL-INDEX.md` |
