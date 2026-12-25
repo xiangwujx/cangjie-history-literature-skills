@@ -1,11 +1,11 @@
 ---
 name: cangjie-two-parts-quijote
 description: |
-  当长篇分两部相隔多年出版时使用：三步——分别标出两部的出版年与出版者、说明第二部是在读者反应与伪续刺激下写成的、最后避免以第一部的读法笼统评价第二部；判据是「两部年份一句＋第二部背景一句＋不笼统一句」。不适用于一次成书的长篇。英文触发：the two parts.
+  当长篇分两部、且后部回应前部出版后的读者与文坛反应时使用：三步——标出两部出版时间、检查后部是否把前部及其传播史写入情节、比较两部的叙事自觉与人物处境；判据是「出版间隔一句＋自我指涉案例一句＋差异判断一句」。不适用于一次成书的长篇。英文触发：the two parts.
 source_book: 米格尔·德·塞万提斯《堂吉诃德》
 source_chapter: 结构
 tags: [cervantes, structure, history, cangjie]
-related_skills: [cangjie-fake-sequel, cangjie-source-flag-quijote]
+related_skills: [cangjie-fake-sequel]
 ---
 
 # 两部：十年之隔，写法不同
@@ -22,7 +22,7 @@ related_skills: [cangjie-fake-sequel, cangjie-source-flag-quijote]
 
 ## A1 — 原著中的应用
 
-解析稿明列体例与两部出版信息（合规说明与版本段）。
+第一部出版于1605年，第二部出版于1615年。第二部把十年间隔写进小说：第二部第59章中，旅店客人告诉堂吉诃德，阿维拉内达的伪续把他写去了萨拉戈萨，堂吉诃德因此改道巴塞罗那；第72章又让伪续中的人物阿尔瓦罗·塔尔费遇见“真正”的堂吉诃德，并在地方官面前声明二者并非同一人（第二部第59、72章）。这说明第二部具有第一部没有的出版史自觉。
 
 ## A2 — 触发场景
 
@@ -31,11 +31,11 @@ related_skills: [cangjie-fake-sequel, cangjie-source-flag-quijote]
 ## E — 可执行步骤
 
 1. 标两部
-2. 说第二部背景
+2. 查后部如何回应前部传播史
 3. 戒笼统
 4. 判一句：这条属第一部还是第二部
 
-**预期产出**：两部＋背景＋警戒。
+**预期产出**：出版间隔＋自我指涉＋差异。
 
 **判停条件**：当任务为一次成书长篇，停止分部讨论，改做整体结构。
 
@@ -52,7 +52,6 @@ related_skills: [cangjie-fake-sequel, cangjie-source-flag-quijote]
 ## 相关 Skills
 
 - `cangjie-fake-sequel`
-- `cangjie-source-flag-quijote`
 
 ## 审计信息
 
