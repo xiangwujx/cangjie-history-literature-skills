@@ -36,7 +36,7 @@
 | p027 | 田余庆《东晋门阀政治》 | 0 | `books/p027-dong-jin-men-fa-zheng-zhi/SKILL-INDEX.md` |
 | p028 | 米歇尔·德·塞尔托《历史的书写》 | 0 | `books/p028-li-shi-de-shu-xie/SKILL-INDEX.md` |
 | p029 | 约克·阿克维德《动物眼中的人类史》 | 0 | `books/p029-dong-wu-yan-zhong-de-ren-lei-shi/SKILL-INDEX.md` |
-| p030 | 罗宾·乔治·柯林武德《历史的观念》 | 8 | `books/p030-li-shi-de-guan-nian/SKILL-INDEX.md` |
+| p030 | 罗宾·乔治·柯林武德《历史的观念》 | 0 | `books/p030-li-shi-de-guan-nian/SKILL-INDEX.md` |
 | p031 | 肯尼斯·彭慕兰《大分流》 | 7 | `books/p031-da-fen-liu/SKILL-INDEX.md` |
 | p032 | 葛兆光《中国思想史》 | 7 | `books/p032-zhong-guo-si-xiang-shi/SKILL-INDEX.md` |
 | p033 | 费尔南·布罗代尔《地中海史》 | 7 | `books/p033-di-zhong-hai-shi/SKILL-INDEX.md` |
