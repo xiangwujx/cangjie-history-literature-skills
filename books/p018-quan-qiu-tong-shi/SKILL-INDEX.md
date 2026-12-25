@@ -5,10 +5,10 @@
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-global-vantage` | 全球视角：站远一点看整块地 | 不站在任何一国的高地上写世界。 |
-| 2 | `cangjie-1500-dividing` | 1500 这条线：为何切在这里 | 一条分界，划出两种世界史。 |
-| 3 | `cangjie-seven-editions` | 七版谱系：底本是最终版 | 第七版是作者生前定本。 |
-| 4 | `cangjie-north-south-gap` | 南北差距：全书真正的问题 | 写通史，是为了问差距怎么来的。 |
-| 5 | `cangjie-two-sets-titles` | 两种书名：先分半，再合全 | 《全球通史》原来拆成两本书出过。 |
-| 6 | `cangjie-cite-2012-print` | 引法：只引 2012 精装，参校新校本 | 一个页码系统，别两头跑。 |
-| 7 | `cangjie-anchor-global-history` | 锚点：1970 初版，2012 中译为引 | 英文初版给源，中译给页。 |
+| 1 | `cangjie-global-vantage` | 全球视角：站远一点看整块地 | 在全球、区域和地方尺度间切换并检验偏见。 |
+| 2 | `cangjie-1500-dividing` | 1500 这条线：为何切在这里 | 核验1500分期的论证及其区域适用限度。 |
+| 3 | `cangjie-seven-editions` | 七版谱系：底本是最终版 | 区分不同版次、修订、重印和选编读本。 |
+| 4 | `cangjie-north-south-gap` | 南北差距：全书真正的问题 | 分析差距的指标、区域、时期和多重成因。 |
+| 5 | `cangjie-two-sets-titles` | 两种书名：先分半，再合全 | 核对两分册与后续合本的实际出版关系。 |
+| 6 | `cangjie-cite-2012-print` | 引法：只引 2012 精装，参校新校本 | 按实际使用版本引注，参校版本另记页码。 |
+| 7 | `cangjie-anchor-global-history` | 锚点：1970 初版，2012 中译为引 | 明确原文版本与实际引用译本的页码。 |
