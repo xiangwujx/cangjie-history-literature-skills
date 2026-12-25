@@ -50,7 +50,7 @@ git add -A && git commit -m "…" && git push
 | 022 | 历史学 | 海登·怀特《元史学：十九世纪欧洲的历史想象》 | 已蒸馏 7 张 | `books/p022-yuan-shi-xue--shi-jiu-shi-ji-ou-zhou-de-li-shi-xiang-xiang/` |
 | 023 | 历史学 | 爱德华·吉本《罗马帝国衰亡史》 | 已蒸馏 7 张 | `books/p023-luo-ma-di-guo-shuai-wang-shi/` |
 | 024 | 历史学 | 爱德华·霍列特·卡尔《历史是什么？》 | 原7张已删除，待重蒸馏 | `books/p024-li-shi-shi-shen-me/` |
-| 025 | 历史学 | 王家范《中国历史通论》 | 已蒸馏 9 张 | `books/p025-zhong-guo-li-shi-tong-lun/` |
+| 025 | 历史学 | 王家范《中国历史通论》 | 原9张已删除，待重蒸馏 | `books/p025-zhong-guo-li-shi-tong-lun/` |
 | 026 | 历史学 | 王家范《百年颠沛与千年往复》 | 已蒸馏 8 张 | `books/p026-bai-nian-dian-pei-yu-qian-nian-wang-fu/` |
 | 027 | 历史学 | 田余庆《东晋门阀政治》 | 已蒸馏 8 张 | `books/p027-dong-jin-men-fa-zheng-zhi/` |
 | 028 | 历史学 | 米歇尔·德·塞尔托《历史的书写》 | 已蒸馏 7 张 | `books/p028-li-shi-de-shu-xie/` |
@@ -104,7 +104,7 @@ git add -A && git commit -m "…" && git push
 | 076 | 文学 | 马塞尔·普鲁斯特《追忆似水年华》 | 已蒸馏 7 张 | `books/p076-zhui-yi-shi-shui-nian-hua/` |
 | 077 | 文学 | 鲁迅《呐喊》 | 已蒸馏 7 张 | `books/p077-na-han/` |
 
-**合计（历史学＋文学卷）**：77 册已建档（p024待重蒸馏），共 **537 张 SKILL.md**（历史学 41 册 285 张；文学 36 册 252 张）。
+**合计（历史学＋文学卷）**：77 册已建档（p024待重蒸馏），共 **528 张 SKILL.md**（历史学 41 册 276 张；文学 36 册 252 张）。
 
 ## 考古学与文化遗产卷规模总表（15 册）
 
@@ -130,4 +130,4 @@ git add -A && git commit -m "…" && git push
 
 **合计（考古学与文化遗产卷）**：15 册已全部蒸馏，共 **105 张 SKILL.md**。
 
-**全库合计**：**92 册、642 张 SKILL.md**（历史学 285＋文学 252＋考古学与文化遗产 105），十三库之外本库自成一体，累计项目总量 13117 张。
+**全库合计**：**92 册、633 张 SKILL.md**（历史学 276＋文学 252＋考古学与文化遗产 105），十三库之外本库自成一体，累计项目总量 13108 张。
