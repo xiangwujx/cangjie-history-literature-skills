@@ -66,7 +66,7 @@
 | p052 | 施耐庵《水浒传》 | 0 | `books/p052-shui-hu-zhuan/SKILL-INDEX.md` |
 | p053 | 曹雪芹《红楼梦》 | 0 | `books/p053-hong-lou-meng/SKILL-INDEX.md` |
 | p054 | 沈从文《边城》 | 0 | `books/p054-bian-cheng/SKILL-INDEX.md` |
-| p055 | 爱德华·摩根·福斯特《小说面面观》 | 7 | `books/p055-xiao-shuo-mian-mian-guan/SKILL-INDEX.md` |
+| p055 | 爱德华·摩根·福斯特《小说面面观》 | 5 | `books/p055-xiao-shuo-mian-mian-guan/SKILL-INDEX.md` |
 | p056 | 米格尔·德·塞万提斯《堂吉诃德》 | 7 | `books/p056-tang-ji-he-de/SKILL-INDEX.md` |
 | p057 | 紫式部《源氏物语》 | 7 | `books/p057-yuan-shi-wu-yu/SKILL-INDEX.md` |
 | p058 | 约翰·沃尔夫冈·冯·歌德《浮士德》 | 7 | `books/p058-fu-shi-de/SKILL-INDEX.md` |
