@@ -5,10 +5,10 @@
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-world-system-unit` | 分析单位：不是国家，是世界体系 | 先换单位，再谈发展。 |
-| 2 | `cangjie-core-periphery` | 核心—半边缘—边缘：三层而非两层 | 半边缘不是过渡带，是稳定器。 |
-| 3 | `cangjie-long-cycles` | 长周期：把景气与制度放在同一节拍上 | 扩张与收缩，不只改价格，还改制度。 |
-| 4 | `cangjie-hegemony-cycle` | 霸权周期：生产、商业、金融三步递进 | 先造得多，再卖得广，最后借钱给别人。 |
-| 5 | `cangjie-incorporation` | 并入与外部场：体系边界是移动的 | 先有「外面」，才有「并入」。 |
-| 6 | `cangjie-antisystemic` | 反体系运动：抗议也长在体系里 | 反对它的组织形态，本身就是它的产物。 |
-| 7 | `cangjie-anchor-modern-world-system` | 锚点：四卷本，锚到卷与主题章 | 不标页码，只标卷次与主题。 |
+| 1 | `cangjie-world-system-unit` | 分析单位：不是国家，是世界体系 | 结合体系结构与国家层面的行动分析发展差异。 |
+| 2 | `cangjie-core-periphery` | 核心—半边缘—边缘：三层而非两层 | 检验半边缘位置的结构功能及其历史变化。 |
+| 3 | `cangjie-long-cycles` | 长周期：把景气与制度放在同一节拍上 | 检验周期波动与制度变化之间的具体关系。 |
+| 4 | `cangjie-hegemony-cycle` | 霸权周期：生产、商业、金融三步递进 | 比较生产、商业和金融优势的变化顺序及其差异。 |
+| 5 | `cangjie-incorporation` | 并入与外部场：体系边界是移动的 | 区分体系外部交换与结构性纳入过程。 |
+| 6 | `cangjie-antisystemic` | 反体系运动：抗议也长在体系里 | 检验反体系运动与世界体系结构之间的历史关系。 |
+| 7 | `cangjie-anchor-modern-world-system` | 锚点：四卷本，锚到卷与主题章 | 按实际版本标卷章和可核实页码。 |
