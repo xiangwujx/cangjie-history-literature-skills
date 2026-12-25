@@ -44,7 +44,7 @@
 | p035 | 赫伯特·巴特菲尔德《历史的辉格解释》 | 0 | `books/p035-li-shi-de-hui-ge-jie-shi/SKILL-INDEX.md` |
 | p036 | 赫尔曼·保罗《过去是什么：历史理论的关键问题》 | 0 | `books/p036-guo-qu-shi-shen-me/SKILL-INDEX.md` |
 | p037 | 钱穆《国史大纲》 | 0 | `books/p037-guo-shi-da-gang/SKILL-INDEX.md` |
-| p038 | 阿诺德·汤因比《历史研究》 | 7 | `books/p038-li-shi-yan-jiu/SKILL-INDEX.md` |
+| p038 | 阿诺德·汤因比《历史研究》 | 0 | `books/p038-li-shi-yan-jiu/SKILL-INDEX.md` |
 | p039 | 陈寅恪《隋唐制度渊源略论稿》 | 7 | `books/p039-sui-tang-zhi-du-yuan-yuan-lve-lun-gao/SKILL-INDEX.md` |
 | p040 | 马克·布洛赫《历史学家的技艺》 | 7 | `books/p040-li-shi-xue-jia-de-ji-yi/SKILL-INDEX.md` |
 | p041 | 黄仁宇《中国大历史》 | 7 | `books/p041-zhong-guo-da-li-shi/SKILL-INDEX.md` |
