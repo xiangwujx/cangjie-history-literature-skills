@@ -22,7 +22,7 @@ related_skills: [cangjie-round-flat, cangjie-pattern-rhythm]
 
 ## A1 — 原著中的应用
 
-解析稿明列类型与核验文本（页首）。
+第五讲用“国王死了，王后也死了”与“王后因悲伤而死”区分时间先后和因果组织；随后以 Meredith《The Egoist》中 Laetitia Dale 的情感变化被暂时隐藏、直到午夜求婚场景才显露，说明情节如何通过延迟信息调动读者的记忆与推理（1927年版第129—138页）。
 
 ## A2 — 触发场景
 
