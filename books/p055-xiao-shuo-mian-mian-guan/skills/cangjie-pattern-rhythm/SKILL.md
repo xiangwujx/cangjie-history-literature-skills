@@ -5,7 +5,7 @@ description: |
 source_book: 爱德华·摩根·福斯特《小说面面观》
 source_chapter: 概念
 tags: [forster, concept, structure, cangjie]
-related_skills: [cangjie-story-vs-plot, cangjie-anchor-aspects]
+related_skills: [cangjie-story-vs-plot]
 ---
 
 # 模式与节奏：长篇靠什么收住
@@ -52,7 +52,6 @@ related_skills: [cangjie-story-vs-plot, cangjie-anchor-aspects]
 ## 相关 Skills
 
 - `cangjie-story-vs-plot`
-- `cangjie-anchor-aspects`
 
 ## 审计信息
 
