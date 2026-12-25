@@ -5,10 +5,10 @@
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-short-twentieth` | 短二十世纪：1914—1991 | 一个世纪可以短过一百年。 |
-| 2 | `cangjie-age-of-catastrophe` | 灾难的年代：1914—1945 | 把两次大战与一次大萧条当一段看。 |
-| 3 | `cangjie-golden-age` | 黄金年代：1945—1973 的非常态 | 那三十年的顺，是例外不是常态。 |
-| 4 | `cangjie-landslide` | 雪崩：1973—1991 的结构松动 | 旧秩序不是被打倒，是自己散了。 |
-| 5 | `cangjie-witness-historian` | 亲历者写史：优势与风险 | 在场的人写得活，也容易写偏。 |
-| 6 | `cangjie-progress-fracture` | 进步信念的破裂 | 经历过那三十年的人，很难再信直线进步。 |
-| 7 | `cangjie-anchor-age-of-extremes` | 锚点：1994 原著，三段为锚 | 按三段与主题锚，页码待核。 |
+| 1 | `cangjie-short-twentieth` | 短二十世纪：1914—1991 | 依据作者的分期论证理解1914—1991。 |
+| 2 | `cangjie-age-of-catastrophe` | 灾难的年代：1914—1945 | 检验战争、革命和经济危机之间的联系及差异。 |
+| 3 | `cangjie-golden-age` | 黄金年代：1945—1973 的非常态 | 分析1945—1973的增长条件及其地区差异。 |
+| 4 | `cangjie-landslide` | 雪崩：1973—1991 的结构松动 | 分别检验长期结构、政策变化和短期触发因素。 |
+| 5 | `cangjie-witness-historian` | 亲历者写史：优势与风险 | 区分亲历、记忆、档案证据和后见之明。 |
+| 6 | `cangjie-progress-fracture` | 进步信念的破裂 | 区分技术、经济、政治和社会维度的进步判断。 |
+| 7 | `cangjie-anchor-age-of-extremes` | 锚点：1994 原著，三段为锚 | 按实际版本、部章和页码准确引注。 |
