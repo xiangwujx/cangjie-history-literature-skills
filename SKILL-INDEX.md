@@ -39,7 +39,7 @@
 | p030 | 罗宾·乔治·柯林武德《历史的观念》 | 0 | `books/p030-li-shi-de-guan-nian/SKILL-INDEX.md` |
 | p031 | 肯尼斯·彭慕兰《大分流》 | 0 | `books/p031-da-fen-liu/SKILL-INDEX.md` |
 | p032 | 葛兆光《中国思想史》 | 0 | `books/p032-zhong-guo-si-xiang-shi/SKILL-INDEX.md` |
-| p033 | 费尔南·布罗代尔《地中海史》 | 7 | `books/p033-di-zhong-hai-shi/SKILL-INDEX.md` |
+| p033 | 费尔南·布罗代尔《地中海史》 | 0 | `books/p033-di-zhong-hai-shi/SKILL-INDEX.md` |
 | p034 | 贾雷德·戴蒙德《枪炮、病菌与钢铁》 | 7 | `books/p034-qiang-pao--bing-jun-yu-gang-tie/SKILL-INDEX.md` |
 | p035 | 赫伯特·巴特菲尔德《历史的辉格解释》 | 7 | `books/p035-li-shi-de-hui-ge-jie-shi/SKILL-INDEX.md` |
 | p036 | 赫尔曼·保罗《过去是什么：历史理论的关键问题》 | 7 | `books/p036-guo-qu-shi-shen-me--li-shi-li-lun-de-guan-jian-wen-ti/SKILL-INDEX.md` |
