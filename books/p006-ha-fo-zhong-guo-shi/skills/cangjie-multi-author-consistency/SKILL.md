@@ -1,7 +1,7 @@
 ---
 name: cangjie-multi-author-consistency
 description: |
-  当使用多作者丛书作整体引用时使用：三步——先核各卷对同一问题（分期、制度性质、社会结构）的判断是否一致、凡冲突处以卷为单位分别引、再看据此如何避免以总主编名义统称全书观点；判据是「一致性核查一句＋按卷分引一句＋总主编统称之戒一句」。不适用于丛书编辑的体例统一工作。英文触发：consistency across volumes.
+  使用多作者、多卷本丛书时：分别核对各卷作者、研究对象和论证；引用时标明具体卷册及作者；若各卷对同一问题存在差异，分别呈现，不以总主编名义统称全书观点。不适用于丛书编辑的体例统一工作。英文触发：consistency across volumes.
 source_book: 卜正民《哈佛中国史》
 source_chapter: 体例
 tags: [brook, citation, authorship, cangjie]
@@ -18,11 +18,11 @@ related_skills: [cangjie-six-volumes-division, cangjie-anchor-harvard-china-hist
 
 ## I — 方法论骨架
 
-六个人写的，就按六个人引。
+多作者分卷作品，按实际卷册作者引用。
 
-## A1 — 原著中的应用
+## A1 — 来源证据与方法归属
 
-解析稿明列主编与分卷作者（前置段）。
+本卡属于多作者著作的引用与观点归属规范，不是该丛书作者提出的史学研究方法。分卷作者必须以各卷版权页为准。现有解析稿的作者名单存在数量错误：六卷实际由四位作者撰写，卜正民同时担任总主编并撰写第五卷。
 
 ## A2 — 触发场景
 
@@ -30,10 +30,10 @@ related_skills: [cangjie-six-volumes-division, cangjie-anchor-harvard-china-hist
 
 ## E — 可执行步骤
 
-1. 核一致性
-2. 按卷分引
-3. 戒总主编统称
-4. 判一句：这条是哪一卷的判断
+1. 记录各卷作者、卷名和研究时段。
+2. 对同一问题逐卷比较论证和史料，不预设各卷结论一致。
+3. 引用时标明卷册及该卷作者；总主编身份与分卷作者身份分开记录。
+4. 对差异保留各卷原貌，不自行合成为全书统一观点。
 
 **预期产出**：核查＋分引＋警戒。
 
@@ -41,7 +41,7 @@ related_skills: [cangjie-six-volumes-division, cangjie-anchor-harvard-china-hist
 
 ## B — 边界
 
-★六卷五作者；中信 2016★。
+★六卷四位作者；卜正民兼任总主编并撰写第五卷；中信 2016★。
 
 ### 使用纪律
 
