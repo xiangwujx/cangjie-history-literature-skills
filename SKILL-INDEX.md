@@ -60,7 +60,7 @@
 | p046 | 奥诺雷·德·巴尔扎克《人间喜剧》 | 0 | `books/p046-ren-jian-xi-ju/SKILL-INDEX.md` |
 | p047 | 威廉·莎士比亚《哈姆雷特》 | 0 | `books/p047-ha-mu-lei-te/SKILL-INDEX.md` |
 | p048 | 威廉·莎士比亚《李尔王》 | 0 | `books/p048-li-er-wang/SKILL-INDEX.md` |
-| p049 | 川端康成《雪国》 | 7 | `books/p049-xue-guo/SKILL-INDEX.md` |
+| p049 | 川端康成《雪国》 | 0 | `books/p049-xue-guo/SKILL-INDEX.md` |
 | p050 | 弗朗茨·卡夫卡《变形记》 | 7 | `books/p050-bian-xing-ji/SKILL-INDEX.md` |
 | p051 | 文聘元《西方文学简史》 | 7 | `books/p051-xi-fang-wen-xue-jian-shi/SKILL-INDEX.md` |
 | p052 | 施耐庵《水浒传》 | 7 | `books/p052-shui-hu-zhuan/SKILL-INDEX.md` |
