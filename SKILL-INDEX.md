@@ -34,7 +34,7 @@
 | p025 | 王家范《中国历史通论》 | 0 | `books/p025-zhong-guo-li-shi-tong-lun/SKILL-INDEX.md` |
 | p026 | 王家范《百年颠沛与千年往复》 | 1 | `books/p026-bai-nian-dian-pei-yu-qian-nian-wang-fu/SKILL-INDEX.md` |
 | p027 | 田余庆《东晋门阀政治》 | 0 | `books/p027-dong-jin-men-fa-zheng-zhi/SKILL-INDEX.md` |
-| p028 | 米歇尔·德·塞尔托《历史的书写》 | 7 | `books/p028-li-shi-de-shu-xie/SKILL-INDEX.md` |
+| p028 | 米歇尔·德·塞尔托《历史的书写》 | 0 | `books/p028-li-shi-de-shu-xie/SKILL-INDEX.md` |
 | p029 | 约克·阿克维德《动物眼中的人类史》 | 7 | `books/p029-dong-wu-yan-zhong-de-ren-lei-shi/SKILL-INDEX.md` |
 | p030 | 罗宾·乔治·柯林武德《历史的观念》 | 8 | `books/p030-li-shi-de-guan-nian/SKILL-INDEX.md` |
 | p031 | 肯尼斯·彭慕兰《大分流》 | 7 | `books/p031-da-fen-liu/SKILL-INDEX.md` |
