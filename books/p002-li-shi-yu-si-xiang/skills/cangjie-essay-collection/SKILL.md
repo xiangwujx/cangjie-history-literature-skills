@@ -18,11 +18,11 @@ related_skills: [cangjie-anchor-history-and-thought, cangjie-intellectual-histor
 
 ## I — 方法论骨架
 
-篇是单位，年代是坐标。
+以单篇为分析单位；写作年代须逐篇核验，不能把全书概括年代直接分配给每篇。
 
-## A1 — 原著中的应用
+## A1 — 来源证据与方法归属
 
-解析稿明列论文集性质与写作年代跨度（合规说明）。
+本卡依据解析稿对全书论文集体例及各篇写作年代的说明，属于论文集阅读和版本整理规范，不是余英时在原著中明确提出的操作流程。写作年代须逐篇核对初刊信息，不能仅凭解析稿所述时间跨度推定每篇年份。
 
 ## A2 — 触发场景
 
@@ -31,7 +31,7 @@ related_skills: [cangjie-anchor-history-and-thought, cangjie-intellectual-histor
 ## E — 可执行步骤
 
 1. 以篇题定位
-2. 标时点
+2. 查明各篇初刊、修订及结集时间；无法确认时标为待考
 3. 戒统一体系
 4. 判一句：这篇写于哪一年
 
@@ -46,7 +46,7 @@ related_skills: [cangjie-anchor-history-and-thought, cangjie-intellectual-histor
 ### 使用纪律
 
 - R 段已标锚点。
-- 须标时点。
+- 须区分初刊、修订与结集时间；未核实不得标确定年份。
 - 须留考订例外。
 
 ## 相关 Skills
