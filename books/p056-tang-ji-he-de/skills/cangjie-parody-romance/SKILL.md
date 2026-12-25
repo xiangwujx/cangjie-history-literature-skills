@@ -1,11 +1,11 @@
 ---
 name: cangjie-parody-romance
 description: |
-  当作品以戏仿既有文类起家时使用：三步——先说明被戏仿的文类套路（骑士冒险、情人崇拜、决斗荣誉）、再指出作品如何借套路并逐步超越它、最后避免只读成滑稽故事；判据是「靶子一句＋超越说明一句＋非纯滑稽一句」。不适用于无所戏仿对象的原创作品。英文触发：parody of romances.
+  当作品以戏仿既有文类为主要写作策略时使用：三步——识别被戏仿的文类及其惯例、从人物行动和叙事场景中找出反讽方式、判断作品是否同时形成对该文类的批评；判据是「文类靶子一句＋文本实例两处＋批评作用一句」。不适用于没有明确文类对象的作品。英文触发：parody of romances.
 source_book: 米格尔·德·塞万提斯《堂吉诃德》
 source_chapter: 核心
 tags: [cervantes, concept, genre, cangjie]
-related_skills: [cangjie-narrative-frames, cangjie-anchor-quijote]
+related_skills: [cangjie-narrative-frames]
 ---
 
 # 戏仿骑士小说：先把靶子摆出来
@@ -22,7 +22,7 @@ related_skills: [cangjie-narrative-frames, cangjie-anchor-quijote]
 
 ## A1 — 原著中的应用
 
-解析稿明列体例与章节安排（合规说明）。
+第一部序言明确把作品定位为对骑士小说的讽刺；第一部第1章写堂吉诃德沉迷骑士小说并照搬其行为规范，第6章则安排神父与理发师逐本审查他的藏书，既嘲弄骑士小说的套路，也对具体作品作有选择的评价（如保留《阿马迪斯·高卢》）。戏仿的靶子是特定文类及其阅读机制，不能把整部小说缩减为滑稽冒险。
 
 ## A2 — 触发场景
 
@@ -30,12 +30,12 @@ related_skills: [cangjie-narrative-frames, cangjie-anchor-quijote]
 
 ## E — 可执行步骤
 
-1. 摆靶子
-2. 说超越
+1. 识别骑士小说惯例
+2. 找文本反讽实例
 3. 戒纯滑稽
 4. 判一句：这一段在拆哪个套路
 
-**预期产出**：靶子＋超越＋警戒。
+**预期产出**：文类靶子＋文本实例＋批评作用。
 
 **判停条件**：当任务为无所戏仿的原创作品，停止戏仿讨论，改做原创分析。
 
@@ -52,7 +52,6 @@ related_skills: [cangjie-narrative-frames, cangjie-anchor-quijote]
 ## 相关 Skills
 
 - `cangjie-narrative-frames`
-- `cangjie-anchor-quijote`
 
 ## 审计信息
 
