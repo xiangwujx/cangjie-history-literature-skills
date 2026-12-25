@@ -31,7 +31,7 @@
 | p022 | 海登·怀特《元史学：十九世纪欧洲的历史想象》 | 7 | `books/p022-yuan-shi-xue--shi-jiu-shi-ji-ou-zhou-de-li-shi-xiang-xiang/SKILL-INDEX.md` |
 | p023 | 爱德华·吉本《罗马帝国衰亡史》 | 7 | `books/p023-luo-ma-di-guo-shuai-wang-shi/SKILL-INDEX.md` |
 | p024 | 爱德华·霍列特·卡尔《历史是什么？》 | 0 | `books/p024-li-shi-shi-shen-me/SKILL-INDEX.md` |
-| p025 | 王家范《中国历史通论》 | 9 | `books/p025-zhong-guo-li-shi-tong-lun/SKILL-INDEX.md` |
+| p025 | 王家范《中国历史通论》 | 0 | `books/p025-zhong-guo-li-shi-tong-lun/SKILL-INDEX.md` |
 | p026 | 王家范《百年颠沛与千年往复》 | 8 | `books/p026-bai-nian-dian-pei-yu-qian-nian-wang-fu/SKILL-INDEX.md` |
 | p027 | 田余庆《东晋门阀政治》 | 8 | `books/p027-dong-jin-men-fa-zheng-zhi/SKILL-INDEX.md` |
 | p028 | 米歇尔·德·塞尔托《历史的书写》 | 7 | `books/p028-li-shi-de-shu-xie/SKILL-INDEX.md` |
