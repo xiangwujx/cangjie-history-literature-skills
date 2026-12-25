@@ -20,9 +20,9 @@ related_skills: [cangjie-zhang-collingwood, cangjie-anchor-history-and-thought]
 
 两边都得读准，才谈得上比。
 
-## A1 — 原著中的应用
+## A1 — 原著中的应用证据
 
-解析稿明列五路主题与三线统摄（合规说明）。
+解析稿只列出“五四与传统”“中西历史哲学比较”等篇目主题，没有提供余英时具体比较的文本段落、比较对象及论证过程。因此，本卡三步属于当代比较研究规范，不能作为原著方法的已证实复现。
 
 ## A2 — 触发场景
 
@@ -41,7 +41,7 @@ related_skills: [cangjie-zhang-collingwood, cangjie-anchor-history-and-thought]
 
 ## B — 边界
 
-★三线：内在理路／反智论／中西比较★。
+★篇目主题可确认比较议题存在；具体比较对象、概念对应及论证结论须逐篇回到原文核验★。
 
 ### 使用纪律
 
