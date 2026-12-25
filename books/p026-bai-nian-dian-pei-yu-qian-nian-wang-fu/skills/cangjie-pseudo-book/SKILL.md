@@ -5,7 +5,7 @@ description: |
 source_book: 王家范《百年颠沛与千年往复》
 source_chapter: 体例
 tags: [wangjiafan, genre, structure, cangjie]
-related_skills: [cangjie-hundred-thousand, cangjie-anchor-hundred-years]
+related_skills: []
 ---
 
 # 「伪著作」：论丛的读法
@@ -22,7 +22,7 @@ related_skills: [cangjie-hundred-thousand, cangjie-anchor-hundred-years]
 
 ## A1 — 原著中的应用
 
-解析稿明列作者自述「伪著作」原话（总览）。
+作者在《再版后记》中将本书自称为由旧文参编的「伪著作」，并提醒读者不要把它当作完整的学术专著。该自我界定直接支持按篇辨认写作背景、避免强行拼成单一体系；具体页码待据所持版本核验。
 
 ## A2 — 触发场景
 
@@ -51,8 +51,7 @@ related_skills: [cangjie-hundred-thousand, cangjie-anchor-hundred-years]
 
 ## 相关 Skills
 
-- `cangjie-hundred-thousand`
-- `cangjie-anchor-hundred-years`
+
 
 ## 审计信息
 
