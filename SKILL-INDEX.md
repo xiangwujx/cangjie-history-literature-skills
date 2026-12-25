@@ -1,6 +1,6 @@
 # Skill 索引 · 仓颉历史学与文学 Skill 库
 
-- 状态：全库完成（2026-12-24）。历史学＋文学 77 册、考古学与文化遗产 15 册，共 92 册。
+- 状态：全库审计进行中。历史学＋文学 77 册、考古学与文化遗产 15 册，共 92 册；p024 原7张因缺少原著应用证据已删除，待重蒸馏。
 - 卡片数的权威口径：`books/<dir>/SKILL-INDEX.md` 与根 `README.md` 规模总表。
 
 ## 历史学（41 册）
@@ -30,7 +30,7 @@
 | p021 | 沟口雄三《中国前近代思想的演变》 | 7 | `books/p021-zhong-guo-qian-jin-dai-si-xiang-de-yan-bian/SKILL-INDEX.md` |
 | p022 | 海登·怀特《元史学：十九世纪欧洲的历史想象》 | 7 | `books/p022-yuan-shi-xue--shi-jiu-shi-ji-ou-zhou-de-li-shi-xiang-xiang/SKILL-INDEX.md` |
 | p023 | 爱德华·吉本《罗马帝国衰亡史》 | 7 | `books/p023-luo-ma-di-guo-shuai-wang-shi/SKILL-INDEX.md` |
-| p024 | 爱德华·霍列特·卡尔《历史是什么？》 | 7 | `books/p024-li-shi-shi-shen-me-/SKILL-INDEX.md` |
+| p024 | 爱德华·霍列特·卡尔《历史是什么？》 | 0 | `books/p024-li-shi-shi-shen-me/SKILL-INDEX.md` |
 | p025 | 王家范《中国历史通论》 | 9 | `books/p025-zhong-guo-li-shi-tong-lun/SKILL-INDEX.md` |
 | p026 | 王家范《百年颠沛与千年往复》 | 8 | `books/p026-bai-nian-dian-pei-yu-qian-nian-wang-fu/SKILL-INDEX.md` |
 | p027 | 田余庆《东晋门阀政治》 | 8 | `books/p027-dong-jin-men-fa-zheng-zhi/SKILL-INDEX.md` |
