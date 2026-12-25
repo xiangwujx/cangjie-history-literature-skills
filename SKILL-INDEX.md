@@ -56,7 +56,7 @@
 | p042 | 但丁·阿利吉耶里《神曲》 | 0 | `books/p042-shen-qu/SKILL-INDEX.md` |
 | p043 | 列夫·尼古拉耶维奇·托尔斯泰《战争与和平》 | 0 | `books/p043-zhan-zheng-yu-he-ping/SKILL-INDEX.md` |
 | p044 | 刘慈欣《三体全集》 | 0 | `books/p044-san-ti-quan-ji/SKILL-INDEX.md` |
-| p045 | 加西亚·马尔克斯《百年孤独》 | 7 | `books/p045-bai-nian-gu-du/SKILL-INDEX.md` |
+| p045 | 加西亚·马尔克斯《百年孤独》 | 0 | `books/p045-bai-nian-gu-du/SKILL-INDEX.md` |
 | p046 | 奥诺雷·德·巴尔扎克《人间喜剧》 | 7 | `books/p046-ren-jian-xi-ju/SKILL-INDEX.md` |
 | p047 | 威廉·莎士比亚《哈姆雷特》 | 7 | `books/p047-ha-mu-lei-te/SKILL-INDEX.md` |
 | p048 | 威廉·莎士比亚《李尔王》 | 7 | `books/p048-li-er-wang/SKILL-INDEX.md` |
