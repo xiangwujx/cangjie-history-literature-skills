@@ -1,7 +1,7 @@
 ---
 name: cangjie-inner-logic
 description: |
-  当解释思想变迁时使用：三步——先在外因（政治、经济、社会）之外提出思想内部的问题意识如何自我推进、说明这一路径不否认外因只调整权重、再看据此如何避免把一切思想变化读成利益或制度的投影；判据是「内部推进一句＋权重调整一句＋投影论之戒一句」。不适用于思想家的心理传记写作。英文触发：the inner logic of intellectual development.
+  当解释思想变迁时使用：三步——先重建思想文本内部的问题、概念关系与论证变化，再考察政治、经济和社会条件如何参与其形成、说明这一路径不否认外因只调整权重、再看据此如何避免把一切思想变化读成利益或制度的投影；判据是「内部推进一句＋权重调整一句＋投影论之戒一句」。不适用于思想家的心理传记写作。英文触发：the inner logic of intellectual development.
 source_book: 余英时《历史与思想》
 source_chapter: 方法诸篇
 tags: [yuyingshi, method, intellectual-history, cangjie]
@@ -20,9 +20,9 @@ related_skills: [cangjie-intellectual-history-method, cangjie-anti-intellectuali
 
 里面也在动，不只外面推。
 
-## A1 — 原著中的应用
+## A1 — 原著中的应用证据
 
-解析稿明列版本谱系与论文集性质（合规说明）。
+现有解析稿只提及“内在理路”这一学术概念及全书论文集性质，没有提供余英时如何在某一具体思想史个案中处理内部问题意识、外部条件及二者关系的完整论证链。本卡可作为思想史研究的分析提示，但当前证据不足以证明其三步流程是原著方法。
 
 ## A2 — 触发场景
 
@@ -30,8 +30,8 @@ related_skills: [cangjie-intellectual-history-method, cangjie-anti-intellectuali
 
 ## E — 可执行步骤
 
-1. 提内部问题
-2. 调整权重
+1. 从原始文本重建问题意识、概念关系及论证变化
+2. 检查外部条件与内部论证之间的具体联系，不预设内因优先
 3. 戒投影论
 4. 判一句：这一变化只有外因吗
 
@@ -46,7 +46,7 @@ related_skills: [cangjie-intellectual-history-method, cangjie-anti-intellectuali
 ### 使用纪律
 
 - R 段已标锚点。
-- 须调整权重。
+- 须同时检验内部文本证据与外部历史条件，不能预设任何一方优先。
 - 须留传记例外。
 
 ## 相关 Skills
