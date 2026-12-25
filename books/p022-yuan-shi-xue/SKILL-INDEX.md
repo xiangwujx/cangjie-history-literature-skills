@@ -5,10 +5,10 @@
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
-| 1 | `cangjie-deep-structure` | 深层结构：四层一起看一部史著 | 一部史书，同时在四个层面上做选择。 |
+| 1 | `cangjie-deep-structure` | 深层结构：四层一起看一部史著 | 分别分析情节化、论证形式、意识形态蕴含和比喻基础。 |
 | 2 | `cangjie-emplotment` | 情节化：给过去安排一种故事型 | 同一堆事件，可以讲成四种故事。 |
-| 3 | `cangjie-argument-modes` | 论证形式：四种解释逻辑 | 形式论、机械论、有机论、情境论。 |
-| 4 | `cangjie-ideology-implication` | 意识形态蕴含：立场藏在结构里 | 不必喊口号，结构已经表了态。 |
-| 5 | `cangjie-tropic-basis` | 比喻基础：语言先于判断 | 用哪种比喻说话，决定能看见什么。 |
-| 6 | `cangjie-critique-of-white` | 对怀特的批评：形式会不会吃掉事实 | 讲得通，不等于发生过。 |
-| 7 | `cangjie-anchor-metahistory` | 锚点：1973 初版，陈新译为本 | 英文本为论据，译林 2009 为参照。 |
+| 3 | `cangjie-argument-modes` | 论证形式：四种解释逻辑 | 区分四种论证形式，不把形式等同于有效性。 |
+| 4 | `cangjie-ideology-implication` | 意识形态蕴含：立场藏在结构里 | 从文本结构分析意识形态蕴含，不推断作者身份。 |
+| 5 | `cangjie-tropic-basis` | 比喻基础：语言先于判断 | 分析主导比喻如何影响历史解释及其边界。 |
+| 6 | `cangjie-critique-of-white` | 对怀特的批评：形式会不会吃掉事实 | 区分叙事形式分析、历史事实和史料证据。 |
+| 7 | `cangjie-anchor-metahistory` | 锚点：1973 初版，陈新译为本 | 按实际使用的英文版或中译本分别核对页码。 |
