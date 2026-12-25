@@ -12,7 +12,7 @@ related_skills: [cangjie-multi-author-consistency, cangjie-six-volumes-division]
 
 ## R — 原著锚点 / 转述
 
-解析稿据合规说明指出：该丛书英文为 Harvard University Press 的 History of Imperial China，总主编卜正民，六卷五作者；中文本由中信出版社 2016 年推出（前置段；各卷章次与页码未逐页核对，标【转述·推断】）。
+解析稿据合规说明指出：该丛书英文为 Harvard University Press 的 History of Imperial China，总主编卜正民，六卷由四位作者撰写；中文本由中信出版社 2016 年推出（前置段；各卷章次与页码未逐页核对，标【转述·推断】）。
 
 — 以上为解析稿对应章节的中文转述或转述·推断，不是逐字引文；不得将当代操作步骤反向归为原著原文。
 
