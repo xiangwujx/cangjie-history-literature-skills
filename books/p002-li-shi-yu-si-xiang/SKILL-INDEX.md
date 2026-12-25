@@ -10,5 +10,5 @@
 | 3 | `cangjie-intellectual-history-method` | 思想史与哲学史：一个问语境，一个问论证 | 同一个观念，两种问法。 |
 | 4 | `cangjie-zhang-collingwood` | 章实斋与柯林武德：跨文化会通的做法 | 会通不是比附，是各按各的脉络。 |
 | 5 | `cangjie-sino-western-comparison` | 中西比较：先保证两边都读得准 | 有一边读错，比较就作废。 |
-| 6 | `cangjie-essay-collection` | 论文集读法：按篇题锚，不按页 | 各版页码不一，篇题才是锚。 |
+| 6 | `cangjie-essay-collection-chronology` | 论文集年代与篇目定位 | 核验单篇题名及初刊、修订和结集时间。 |
 | 7 | `cangjie-anchor-history-and-thought` | 锚点：台北联经本，篇题为准 | 篇题与主题定位，页码一律待核。 |
