@@ -5,7 +5,7 @@ description: |
 source_book: 余英时《历史与思想》
 source_chapter: 锚点制度
 tags: [yuyingshi, citation, anchor, cangjie]
-related_skills: [cangjie-essay-collection, cangjie-sino-western-comparison]
+related_skills: [cangjie-essay-collection-chronology, cangjie-sino-western-comparison]
 ---
 
 # 锚点：台北联经本，篇题为准
@@ -51,7 +51,7 @@ related_skills: [cangjie-essay-collection, cangjie-sino-western-comparison]
 
 ## 相关 Skills
 
-- `cangjie-essay-collection`
+- `cangjie-essay-collection-chronology`
 - `cangjie-sino-western-comparison`
 
 ## 审计信息
